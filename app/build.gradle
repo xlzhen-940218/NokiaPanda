@@ -1,0 +1,62 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace "com.qinque.panda"
+    compileSdkVersion 36
+
+    defaultConfig {
+        applicationId 'com.qinque.panda'
+        minSdkVersion 21
+        //noinspection ExpiringTargetSdkVersion,ExpiredTargetSdkVersion
+        targetSdkVersion 36
+        versionCode 4
+        versionName "1.1"
+        useLibrary 'org.apache.http.legacy'
+        ndk {
+            // 仅包含 armeabi-v7a。Gradle 会忽略 libs 目录下其他的 ABI 文件夹。
+            abiFilters 'armeabi-v7a'
+        }
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    sourceSets {
+        main {
+            // 告诉 Gradle 在哪里找到 JNI (Native) 库
+            // **关键修改在这里**
+            jniLibs.srcDirs = ['libs']
+
+            // 如果你只放了 .jar，可以省略 jni.srcDirs，但如果你同时有 jni 源代码，则需要
+            // jni.srcDirs = []
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+
+    buildFeatures {
+        buildConfig = false
+    }
+
+
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation files('libs/classes-dex2jar.jar')
+
+}

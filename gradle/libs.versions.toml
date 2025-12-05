@@ -1,0 +1,31 @@
+[versions]
+agp = "8.13.1"
+androidGifDrawable = "1.2.29"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+appcompat = "1.6.1"
+localbroadcastmanager = "1.1.0"
+material = "1.10.0"
+activity = "1.8.0"
+constraintlayout = "2.1.4"
+oauthSignpost = "2.1.1"
+universalImageLoader = "1.9.5"
+
+[libraries]
+android-gif-drawable = { module = "pl.droidsonroids.gif:android-gif-drawable", version.ref = "androidGifDrawable" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+localbroadcastmanager = { module = "androidx.localbroadcastmanager:localbroadcastmanager", version.ref = "localbroadcastmanager" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+
+oauth-signpost = { module = "oauth.signpost:oauth-signpost", version.ref = "oauthSignpost" }
+universal-image-loader = { module = "com.nostra13.universalimageloader:universal-image-loader", version.ref = "universalImageLoader" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+

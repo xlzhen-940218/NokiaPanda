@@ -1,0 +1,2068 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 5G+T0pfTAGTALoOmA8tY1YHTB6M=
+
+Name: assets/bdxadsdk.jar
+SHA1-Digest: l4+nZxBQayqi3BUC4mlzVcxk404=
+
+Name: assets/bin/Data/0000000000000000f000000000000000
+SHA1-Digest: pFaGbIT/eMBqZujCONeXmXldLvg=
+
+Name: assets/bin/Data/01278ff4ef7dd1e49bb50d6e61f3b044
+SHA1-Digest: 2+VX2wVslVPyOzuOlAkHLcBZe8s=
+
+Name: assets/bin/Data/01d5ce828450ba049b0584417c3c6f63
+SHA1-Digest: Vs+/Ta8ECLEu2GYxXJhxF73+YFc=
+
+Name: assets/bin/Data/0498d8dfd03859b4daa95cb205778e7e
+SHA1-Digest: E/O4jNLuc/faHf/f9Alwv2+4Jkw=
+
+Name: assets/bin/Data/052ec975f9b27ac419cd9a39a6a2f9bf
+SHA1-Digest: QGJdR6ffeZHm/UmMfb2sIWEeKQg=
+
+Name: assets/bin/Data/06c99d14c3005b140a47077af7ca5007
+SHA1-Digest: 3wo7y0QoYjjPCb+uQWf9Q4UvfYw=
+
+Name: assets/bin/Data/06e57f8c1cd662343af40ee31b9a2f3d
+SHA1-Digest: FG2HdjxZQsJ9T0/MU7nLY/L/OSQ=
+
+Name: assets/bin/Data/081e98e311f45564483f2d6558084a8b
+SHA1-Digest: pct+kTOXnLVWy6Mi0q1PN5CVLYw=
+
+Name: assets/bin/Data/087b5b414d6ecec4c96f76927a0009f1
+SHA1-Digest: wjK2fKX7QGAZ9rJtZn/1kOz69c0=
+
+Name: assets/bin/Data/0940747bbd93a4791bcbb76edb08f394
+SHA1-Digest: Ik9AhEWPwzjTelCHRW7bNxI31BI=
+
+Name: assets/bin/Data/0940747bbd93a4791bcbb76edb08f394.resource
+SHA1-Digest: k26sfUICU+EnfJ99Ic3plSKxHR8=
+
+Name: assets/bin/Data/09ca4dbb89da6d24295742afd1a4f76a
+SHA1-Digest: OZdbTQeN1hAfNlI3I8Ei6I91aTs=
+
+Name: assets/bin/Data/0a265f649ae0c0447bb2daeb03a08388
+SHA1-Digest: Nw/TESKkcltW299tEyBOADkcGO0=
+
+Name: assets/bin/Data/0a3e46571af931f45a1fae3c8508e436
+SHA1-Digest: t0uxjda/+r57qlw3P7P4WlLD1ZA=
+
+Name: assets/bin/Data/0a497cd147f3b9a4aad76e0f8c4e4393
+SHA1-Digest: rwX/WQ+vU8+ITps+hgrRJcPqkqQ=
+
+Name: assets/bin/Data/0bc8196fdde943c4a8c532091396cc59
+SHA1-Digest: Q+0RjFsuQSD3m6+qOJg3NDyCUEA=
+
+Name: assets/bin/Data/0bcc9ab9866b9df4fb35bc2e7a4de024
+SHA1-Digest: h5Mn9KfeZfbDZnnFjt23EOmK7mk=
+
+Name: assets/bin/Data/0e31088b4ee4cde4e9ca612511990a2a
+SHA1-Digest: UK/neY810TZVTQrkeV5pCWQ9Fk8=
+
+Name: assets/bin/Data/0e4484db27f82e141a3d400f9d7e3aa6
+SHA1-Digest: q8+l0Ib8/Qh/JBsKbydGfntr13g=
+
+Name: assets/bin/Data/0ea13af762fd5434eb56c1d4f08356a0
+SHA1-Digest: rNWrI9om0KK1+nS9RqQ7YSxjV30=
+
+Name: assets/bin/Data/0f10913a5067fcc4d949dcf1c418b26a
+SHA1-Digest: t3QvLwoa6FBx9foVGYtM3A77BIU=
+
+Name: assets/bin/Data/11dce1e9173f6e345a4bf12363b14b36
+SHA1-Digest: FhuGlitMbYD7Ab8YdrW+nxJ1qxw=
+
+Name: assets/bin/Data/12ee68a8062ed1548b7b5ee657c6f0d0
+SHA1-Digest: 2lnj7hi+/GJmqyQ1U5T230lZ6lI=
+
+Name: assets/bin/Data/14eb1fa3123ddfe44b9847f900fb2bc2
+SHA1-Digest: OsaTkpfd0WrZRM5dQ45ipc77EvM=
+
+Name: assets/bin/Data/15b965b603d208d4d886076e3fc06f76
+SHA1-Digest: Ta+TqVDZ2ySWzETBX5fmSedkr0g=
+
+Name: assets/bin/Data/15d71b294c9414942b71f17e69613d75
+SHA1-Digest: U0PfhPtT31vxMURh7AizjQNznVk=
+
+Name: assets/bin/Data/1aaabbf4d01f726449169bcd0461a39d
+SHA1-Digest: vjRB0T11z9XyRVqBofHsiLoB4Ug=
+
+Name: assets/bin/Data/1b9a956d364f64257a9cc562b0076d4d
+SHA1-Digest: wrUNsB+qDVo3tnI/LwLuFe/gO0E=
+
+Name: assets/bin/Data/1e1bfee204292b54eb0ee5620a2becf0
+SHA1-Digest: 7J3zt5W/k+IyJ8rXnFnYDGKeTjg=
+
+Name: assets/bin/Data/1e3db8ed40d4ee94186611639a42ca40
+SHA1-Digest: b2bhlVyZAy+VRWqT0AgnNj3XHLs=
+
+Name: assets/bin/Data/1ee9a387055e9fd4f8c05097f144513f
+SHA1-Digest: dfZP9LR5lHDFHdgyXIuyOSy81Ec=
+
+Name: assets/bin/Data/2105f17e40d749843b1b9de50418977c
+SHA1-Digest: US43yZiqqDvbQF3AMYuERtEKo+U=
+
+Name: assets/bin/Data/216b7c847cfa4fb4e9bad57e02d9689d
+SHA1-Digest: dJkjyS60SDlmbfvc24Jm+Lf8jqw=
+
+Name: assets/bin/Data/225c25c079a63f44ea2a9efeef56a55b
+SHA1-Digest: l6NTJL3zpy6BXHY/CsYlgbhjhcI=
+
+Name: assets/bin/Data/2426f0ac49f0baa4194629c7134ddc51
+SHA1-Digest: 4mSMSsYATD+DxQNLvBOMp8zqJu8=
+
+Name: assets/bin/Data/252a79669b72f4845a336b6a11040a35
+SHA1-Digest: 8aQ2A2m3BfmFkRZ2dCZH/o2J8O0=
+
+Name: assets/bin/Data/258248ccffcf66143a73e8b4538bc30e
+SHA1-Digest: iJ39Vvy/988B+t569UUwwG60kQ0=
+
+Name: assets/bin/Data/2701691ebd8df411fa32bfb21f1c490d
+SHA1-Digest: +U1yvHJ9LqSyMz7elKWgbpciMRU=
+
+Name: assets/bin/Data/2701691ebd8df411fa32bfb21f1c490d.resource
+SHA1-Digest: UBFtLnRE3nFSPZ3/9Jp0guOyPCg=
+
+Name: assets/bin/Data/275f27a9ac54bda43b366b465b23d609
+SHA1-Digest: h2qbDkl+Hi/IFQxNakYOUr0TMVo=
+
+Name: assets/bin/Data/27dc4a04b4e6cfe418c56f911a69914b
+SHA1-Digest: 90/uv4g2QvbqUl24EYTX0YFlmCU=
+
+Name: assets/bin/Data/282c65aadcde49f4ba66dd491c50d5df
+SHA1-Digest: q5ZzB00WYd2D0FuNumuFEvDDxzg=
+
+Name: assets/bin/Data/2933fcf754d9b574f9bed4bd31da01c8
+SHA1-Digest: TJHAJQ4iT5iJ5J5TPmNNJ1tBn3g=
+
+Name: assets/bin/Data/2990f97a3a1f32a40a4b54445686b7fc
+SHA1-Digest: 5K5B12g8KxWE6B6/fcsDLSvTpYk=
+
+Name: assets/bin/Data/2a32bae160f254779b14d6b2dbae21ba
+SHA1-Digest: dVpmYC9XHBMfAm7+NfNdwWoicHI=
+
+Name: assets/bin/Data/2d127305e0088e04cb461cc50710e74d
+SHA1-Digest: zpw66/gAQ1l/501tll0rg2kBqqE=
+
+Name: assets/bin/Data/2d546be9fca6ff94a9ea0c50daabe95c
+SHA1-Digest: 51J85xc9PKKOGQrQkecXtO35rcs=
+
+Name: assets/bin/Data/2dd0da64d565f2f4c8b32c5054f7ce3e
+SHA1-Digest: Q2NbWqD45eUqAGAbX2dR/CN6d1U=
+
+Name: assets/bin/Data/2de41f09a5aef2145b92434ca3ec4c6e
+SHA1-Digest: y3cA04Ok5832qswrl1Jo964QZm0=
+
+Name: assets/bin/Data/2e3075d98d8f79a438dbd295ce5daad4
+SHA1-Digest: N4Isd754meMOWn+9qfBK5l1q7eQ=
+
+Name: assets/bin/Data/2ed599042c5801f418bcc1f0958cd3a1
+SHA1-Digest: qDQbvyCJRGqzxKlCiqU3kwlWxhU=
+
+Name: assets/bin/Data/2ee75b0da0255f7409d22eca3f0504bc
+SHA1-Digest: qIQX996aif5AwqMvyp/5mm10QVw=
+
+Name: assets/bin/Data/310ad1c1707d11947ade13f340c72583
+SHA1-Digest: Sj4JdFny0IsSL5kZQfQEt2nZP3Q=
+
+Name: assets/bin/Data/3519a46955e5dea45809a62877b0a398
+SHA1-Digest: C0BWcZt9KoZvopsQ1ahYPWTqj+4=
+
+Name: assets/bin/Data/36377090bdff46541b7bd85cb2eae759
+SHA1-Digest: 8Ni2Hvft1t5veHfWmnRuUuEszuk=
+
+Name: assets/bin/Data/37408b6477dc611428be5cd457e18020
+SHA1-Digest: 42SyRsae1qN3wlOFDcRia/rqp1Y=
+
+Name: assets/bin/Data/38f4efeb0d7171348877da2ba3f51e6d
+SHA1-Digest: Lbl6vZhr40VWU3GroHI8nN1w0xA=
+
+Name: assets/bin/Data/38f4efeb0d7171348877da2ba3f51e6d.resource
+SHA1-Digest: ichl8yfDM7Ocb9TcifMRt/iO3BM=
+
+Name: assets/bin/Data/39663ade9183ac3478eb21e2e073bb81
+SHA1-Digest: HabSdaSDpvsZ5Z16dfRji5oFgIc=
+
+Name: assets/bin/Data/3a7a8cfcd15de794eb1663599a64d631
+SHA1-Digest: oiVSjkgfwC9r0AgBI22SnQ3/9tM=
+
+Name: assets/bin/Data/3b2c58a2d5592bf498e0c2ca8999aac4
+SHA1-Digest: 2yTmEPaqjNBCQbrDZ2y6GliCKx0=
+
+Name: assets/bin/Data/3d44b763022c5a6408512b43ec32552b
+SHA1-Digest: 8gZDWiY6lLjMi8hU0Gdl00UCYEE=
+
+Name: assets/bin/Data/3f1f12cdd4ab6bc49bde23f918bcf370
+SHA1-Digest: oeZ478GpEEg27LgCZIowIEFrCvM=
+
+Name: assets/bin/Data/3f641af8ec068f143b3be2b9b285fa2e
+SHA1-Digest: N39of1II6NhSPJquiQ7cqBD6aEI=
+
+Name: assets/bin/Data/42f60dec272e56b44bc3bdf7934e6529
+SHA1-Digest: VMduex+V6nlckD4lzWRyDQgXkqI=
+
+Name: assets/bin/Data/4407d0c3faf7a584d850eab1f83beb1e
+SHA1-Digest: mXuO/iTK1QfWeKCqwB0QiGNsQuA=
+
+Name: assets/bin/Data/4535bc29935054e1eaea744b371e97fe
+SHA1-Digest: tnQ13td+3GV8e3IICcGllCb58Rw=
+
+Name: assets/bin/Data/45a534d07d53a22419b6c8a5eb7f9a07
+SHA1-Digest: mhOdFQQFLRl96rMDzULvy0+es0I=
+
+Name: assets/bin/Data/45f867607ecb543419d328355435a953
+SHA1-Digest: gU/HqdgAd7BAOwu/bpkg7OPAEuQ=
+
+Name: assets/bin/Data/461481e14d5d38344ba34b52ad53da41
+SHA1-Digest: m5Pv6cmZ5DAi6g0b5kHAdOJlnSU=
+
+Name: assets/bin/Data/4729ac1be0dd3c04980c8526e85fbb78
+SHA1-Digest: g0/6BJL3iwpaSplpe/oAgU+OAOg=
+
+Name: assets/bin/Data/47a7f28127763ef469d214002da9358c
+SHA1-Digest: tkeUeQGPfeA8IhhWg518cqTfJeA=
+
+Name: assets/bin/Data/47ac7e69bb0a86a408849c7afe1c71a0
+SHA1-Digest: ym30TefFG3Z7uzzioPQy0e9vS4M=
+
+Name: assets/bin/Data/48f2eb11cbb35e64aa230ee9af52537a
+SHA1-Digest: jOlZAGoSrF/xcUYzXbIrP9F7wD4=
+
+Name: assets/bin/Data/4940ed46fccda1548a7ee4148ee29309
+SHA1-Digest: 66zcnGaB0T3b3318E9ap0/y4+ZM=
+
+Name: assets/bin/Data/4dab67edb6dd6aa428600b70b406a797
+SHA1-Digest: 7oZpoi12iBHVf2r14jOKIE8Oglo=
+
+Name: assets/bin/Data/4e01add1696fb0b468fb915c7aa86efd
+SHA1-Digest: Q5S4iRs3zAN37a3+KUqTP7aOx0Q=
+
+Name: assets/bin/Data/4e01add1696fb0b468fb915c7aa86efd.resource
+SHA1-Digest: /IipulRoY0zyEDyeRMTNxVOgqWQ=
+
+Name: assets/bin/Data/4fda6dd05233c1b46bdc038ae4653aac
+SHA1-Digest: VgNhK9o1y6tylBsJ6kC9MhcnoXs=
+
+Name: assets/bin/Data/5024382d7d71a0945b950114f5cde292
+SHA1-Digest: gc76g3aBpifpj/yGIc27YvYXZS4=
+
+Name: assets/bin/Data/51eada5317c86a7498b6e843b8b985dc
+SHA1-Digest: mK0OU0P5Ze/VKgPrUaHmXMbsR4s=
+
+Name: assets/bin/Data/5202f96a0e2ec6148b2d4f9022df851e
+SHA1-Digest: iXTw3raRL11otBCF5f1c0e7rVU0=
+
+Name: assets/bin/Data/52058123c475b7240aa07c2cd337ffd6
+SHA1-Digest: wywtVmWHfE+dfWcJUQ8+gIBno2U=
+
+Name: assets/bin/Data/5253be2b9b6fa2b4aa8a7ce652f85195
+SHA1-Digest: BpcdB9P05Rprbzei3GN99hsNDiU=
+
+Name: assets/bin/Data/53076b9809d58c34491646bbb9ced450
+SHA1-Digest: 9e08RPbsOAijebA4l7k9+lMsXoA=
+
+Name: assets/bin/Data/53344c2fb55b5ba4f89887c80bffec2a
+SHA1-Digest: HHil1OmRDlsMJDZJHnRL/7Awa6U=
+
+Name: assets/bin/Data/53757889b73355f499d956aa836b9416
+SHA1-Digest: manKt9xQNk4lq9zM+T1wHIeXyIM=
+
+Name: assets/bin/Data/55be0eee87d1dd84995b68eea24b41a9
+SHA1-Digest: M32qZc0/o1nBtOS6dPz7tt6WUD8=
+
+Name: assets/bin/Data/56982c5cb5c17de4f9efb64081b3a5b6
+SHA1-Digest: MPTm+0zadn5r+EYvT6iv49/XLJo=
+
+Name: assets/bin/Data/56e930f234909b94ab9769c3ee6c0a5a
+SHA1-Digest: aRVIfvwz2BTPfXVxk0fsSBLAbMo=
+
+Name: assets/bin/Data/57da31239cc8dc94dbbb97d7020235f5
+SHA1-Digest: Kk3jc4NL/hwzEzl+SwLv9o6CZu4=
+
+Name: assets/bin/Data/5ace0f71658d3e6478e5a15382ee1adb
+SHA1-Digest: V+u7T/CxaH9t3juILwcSumi3SRU=
+
+Name: assets/bin/Data/5f4149b62ba5a8544b9a97de9b56935c
+SHA1-Digest: jcSNVm4d2DYXks9dz2yjv4KyAac=
+
+Name: assets/bin/Data/5f8e85c98ff1d2240a3e0f711297af13
+SHA1-Digest: tIGGmkghm1/hRi+yFh3FyVJq9Yk=
+
+Name: assets/bin/Data/601a4b47bf919df41847a8cc57a00a81
+SHA1-Digest: uyggSVSsk3inxqxaj1BQq9gIzUk=
+
+Name: assets/bin/Data/6182c1fae2e55404ba0e2071fbef460f
+SHA1-Digest: EP+cBOuqoOGLRlHg2OR79uyjMHs=
+
+Name: assets/bin/Data/624fec4e06239e149be255502188b3f0
+SHA1-Digest: MNLXMWTswVaSm5voB7z4Efs/vlI=
+
+Name: assets/bin/Data/629701e364f4c7a4db3ce69eee4d4a62
+SHA1-Digest: yOi4BW870EX04cfr+NeP05+4ueI=
+
+Name: assets/bin/Data/64b70112e8fe041d7a310cf81ef1986f
+SHA1-Digest: UDcxNv6HlBsfzlMbeyEnfE4VUFE=
+
+Name: assets/bin/Data/64dc6443d47451248aa140b19b42ec52
+SHA1-Digest: 82McElQgqn2iAUo6/zBQYXe7qdI=
+
+Name: assets/bin/Data/659c127593cd81e468f266df17308c7a
+SHA1-Digest: MptKYZRehGZ6Xfr1IvqaF2nV8cY=
+
+Name: assets/bin/Data/6601c7873f2fd404fab3e925c03d1ed7
+SHA1-Digest: MdQdCr2tJyculh9EExjJOQt2lcs=
+
+Name: assets/bin/Data/6601c7873f2fd404fab3e925c03d1ed7.resource
+SHA1-Digest: NKIjbekdWk/Qr8VoDIhs/1oyy/o=
+
+Name: assets/bin/Data/661c999e26d1ff446988d563812714de
+SHA1-Digest: GhVd0+iZwBeB/0yhHNu1VMndza0=
+
+Name: assets/bin/Data/66e7940f4bf11446a8bf75cec7b0cf97
+SHA1-Digest: 9qJ5pQFczfJAhyY9rGH1Eor0PVE=
+
+Name: assets/bin/Data/68ee968a30a23c74f9a684000c25f92c
+SHA1-Digest: HMgkyT1AMVEJlR0pBZW/xOeMT4Q=
+
+Name: assets/bin/Data/6a440e23a070b524588ca56b01e1f19c
+SHA1-Digest: vRflE/L0cH1Qex7lJxzvE9yXBkQ=
+
+Name: assets/bin/Data/6a4db0d800a5a5440926c97ad370fa3e
+SHA1-Digest: 1n/Wo6Q/+XpdVSq3LGOSSS5fEX0=
+
+Name: assets/bin/Data/6b3bac82f68e5614188eef28a6861e4c
+SHA1-Digest: uP0o+wv1q0wCMymJ/mRVCMCDmXs=
+
+Name: assets/bin/Data/6b4fec01642877c42810be3269535fee
+SHA1-Digest: 4r1LZ4UsGGXhKd+mYErpCYFpyco=
+
+Name: assets/bin/Data/6e281f9cdb0721d479d89fe2d35264ef
+SHA1-Digest: ZHvOAm/CcxzahvzYj/uHewnbXA0=
+
+Name: assets/bin/Data/6e281f9cdb0721d479d89fe2d35264ef.resource
+SHA1-Digest: j0KLwwiW1RG6HpYq9UtkP4TgxGk=
+
+Name: assets/bin/Data/6f50d925a5a8bc649b27c753de051228
+SHA1-Digest: 3VVTQfaAC/9jq1gZtHQ88Mu9kOc=
+
+Name: assets/bin/Data/6fe2ae456da0ec04b99575bb185ae414
+SHA1-Digest: ATO/ZLHK56Znabj8zjbAIAV9iwk=
+
+Name: assets/bin/Data/7161726609d45e04385c27eddaa2ccdb
+SHA1-Digest: ZMDHjzsmNSDUVcx90Y+dlC/fPnQ=
+
+Name: assets/bin/Data/721937a9b32c94d44a9c64fb64a0a15e
+SHA1-Digest: IEu6Ub+rvP8qnKrVidTZIg1ipf0=
+
+Name: assets/bin/Data/7244f2dc961d22245b9a7fe04735b0a6
+SHA1-Digest: A01UE0cwFiE3tmGSUWwHP2Gh25s=
+
+Name: assets/bin/Data/7289d0c6c61acff499605c2a42ecfc67
+SHA1-Digest: kQ+5h5HHdEin2SSkaR4n7EIWwsM=
+
+Name: assets/bin/Data/7606b5fef2296d84a978d48858269ed0
+SHA1-Digest: qbDkzk9M4pdSPeg9ULmdDGbK59w=
+
+Name: assets/bin/Data/76a8feba57ccdf340867a12ba4bcf1fc
+SHA1-Digest: G47YqzPZtVcyHJi7SabTRmGbuHk=
+
+Name: assets/bin/Data/77c5e2876f082524fa32c111e687fc70
+SHA1-Digest: PneX2fvRt4OGOa2icsxrzhePM4w=
+
+Name: assets/bin/Data/77f4f9773173b684fa78dd1251e441fc
+SHA1-Digest: Ki7dcHqI69TTvQmfOx8x+J+L2ss=
+
+Name: assets/bin/Data/783c7091d48387c4ca3ba7c9f472884e
+SHA1-Digest: n5T3Q/+o+8dysVowdl6dKCF9Gvo=
+
+Name: assets/bin/Data/79b1395c1dd2dc14ca0a4d960d193ed9
+SHA1-Digest: V8/GjnKzdBAL1TOm/pNCu4Q0FqU=
+
+Name: assets/bin/Data/7c33a5cc0473f7d409b471b0c19a2738
+SHA1-Digest: FUktDv6PrHuD+ug7ARTcQkkwhRo=
+
+Name: assets/bin/Data/7da8890c1cb77ff4fbf927bf97e0ffde
+SHA1-Digest: byCW3jI6CC/V2/vQooxnxopd1mQ=
+
+Name: assets/bin/Data/7f9a0ca58a2e72144b12c366667bf091
+SHA1-Digest: jllQ9/iEq09n394yWEdR35cFWlk=
+
+Name: assets/bin/Data/8076d2e2bd8d7db4ea22a6bbcb316dc2
+SHA1-Digest: KnmgzKwQHOT4JQWldxR8Up3WAp0=
+
+Name: assets/bin/Data/84ef13a286a5c454b818a17926049ca4
+SHA1-Digest: GxOEy1q/WI/b0sS8rZDlB1ZCTRE=
+
+Name: assets/bin/Data/85be5be98a024cf45abc3fb1ba5e6fbd
+SHA1-Digest: nvBgTAV8d15Nr0gozd72H8yymZQ=
+
+Name: assets/bin/Data/86d9653d78490504fb44e10845ef4ba2
+SHA1-Digest: HQO9rY/TBqYCPmnaaSA7YcHYJXw=
+
+Name: assets/bin/Data/86ee905919687d1498da6b33030ca8eb
+SHA1-Digest: wZ30gxJ0/h2bCiRLmDc/JPiGl+E=
+
+Name: assets/bin/Data/89a38c8d73e2b584888e541491ee8812
+SHA1-Digest: kvucFoE7xTjDLo2YBOxScs8cGEg=
+
+Name: assets/bin/Data/8a45c7eb6d1c15740ba0cc6c92ceb6bf
+SHA1-Digest: Z53xiDa8fVlXB56FseSckJGutEE=
+
+Name: assets/bin/Data/8b0e12f802223ab4cbabbf0a4de7e643
+SHA1-Digest: cLmoNu5JPG6wGW1gE/xVxdRmyVU=
+
+Name: assets/bin/Data/8cae93bcc4375ac4993f1f20352a3e67
+SHA1-Digest: k0tlhISF/KIegPffhk5bZ3ToQaY=
+
+Name: assets/bin/Data/8ccdbbd9c2f0546cbac260d7ca69fd15
+SHA1-Digest: AJh5/AmrnFzj/yU6p3agBMuXHqs=
+
+Name: assets/bin/Data/8ccdbbd9c2f0546cbac260d7ca69fd15.resource
+SHA1-Digest: +B4U0DE5lUN9CZdgIS2M31h4NJ0=
+
+Name: assets/bin/Data/8cd1199775fa3a5469043b969d5a6da3
+SHA1-Digest: do6LjlBcTVnlmVSfSU5CYgLhyzc=
+
+Name: assets/bin/Data/8d30da9c1080044fab6e70eba965b9e8
+SHA1-Digest: A4FgQ7HdguOAlb7vxpk0TVWEgTc=
+
+Name: assets/bin/Data/8d30da9c1080044fab6e70eba965b9e8.resource
+SHA1-Digest: ly2F7nhBXFyYyyu+RhJJQO7RZzA=
+
+Name: assets/bin/Data/8d3b4a8e73958b54bafbab8b223d0e37
+SHA1-Digest: pjAbAI53TxGAQqYcyG+mogu9BAk=
+
+Name: assets/bin/Data/8e4e517b77945a34bbbd4f52417baaa1
+SHA1-Digest: 33OqFuy5ncWDrmn8FJOuOzIScbI=
+
+Name: assets/bin/Data/8ef104cac9b5dec4790feb248634de3d
+SHA1-Digest: 7UAqgnWDIO4PQIQz9R4tjYaLTh0=
+
+Name: assets/bin/Data/8fb205e9285c6a241baa0ee0218444a0
+SHA1-Digest: ZCFlaqWffiWYZEMCV51E5OgvhYk=
+
+Name: assets/bin/Data/8feb16a2163b16f46885e980cf1feff4
+SHA1-Digest: OVoM9YjGPr9y9HEY4nDyW9qVeEI=
+
+Name: assets/bin/Data/900f699606bb8804ba11d8481ac0d898
+SHA1-Digest: d5jlVFO3QJM1fiMiL4gF41+U/1U=
+
+Name: assets/bin/Data/90f240ad318994b32bcd0c16bad92efa
+SHA1-Digest: /tMGxjIKWFHUcjpFfpqgJwxfdVM=
+
+Name: assets/bin/Data/9116473edf1dedb4285adc38dc0dbaf6
+SHA1-Digest: jFljcaXkgIcJ5Rxc0rgXy1NAS9E=
+
+Name: assets/bin/Data/91f5730e72d11b54d96996cda2e33751
+SHA1-Digest: D7j0sjetTPCVxMaA/bn8aV4T4pY=
+
+Name: assets/bin/Data/927558b65c536ae4f929fd03cc7677b6
+SHA1-Digest: p0FN7WKgIG05zFHNn3rj3jm7hd0=
+
+Name: assets/bin/Data/9525fbf6d790d8f4b905927f05796197
+SHA1-Digest: cHCNelUm/z0K76IUM/WuEREaCKU=
+
+Name: assets/bin/Data/9595cb11e9f21f249b32446901833227
+SHA1-Digest: M792QJqUjASFEvBiBkOcyRj2SQU=
+
+Name: assets/bin/Data/98213b31e894e5c42965b9f9fb9c52d1
+SHA1-Digest: s76kYep13IyjJJdFsrr3D6rgVFA=
+
+Name: assets/bin/Data/98725844334c63b40ae1b19c249e2f08
+SHA1-Digest: t43qIe7hfGm4f/YPMsBCyB0JJYs=
+
+Name: assets/bin/Data/9957d6e2d25112d409643cb9244d8776
+SHA1-Digest: /96w64th6BapQtbypQ/t/OXT4D4=
+
+Name: assets/bin/Data/9a8b0eb270785734594808028038c0c1
+SHA1-Digest: da3tqRueBgXcJ6bxuS/SEkop4tA=
+
+Name: assets/bin/Data/9c9f4c0b50b0c6d40adea34af5993857
+SHA1-Digest: C8Rg0yZh9TGie76sNAXpOIxvY2U=
+
+Name: assets/bin/Data/9ccb4658f89d87844b42cb586ce2b224
+SHA1-Digest: AVwzFEDQxMi4Kauu3hA5S/CBuZA=
+
+Name: assets/bin/Data/9cf937700ab672d40bcb5384224c8a35
+SHA1-Digest: IlebgFCPzbo1HBqefEE4GL5rzEA=
+
+Name: assets/bin/Data/9d4fa6d692176ac4daa5d179de34b9a6
+SHA1-Digest: mFsQ+CXn4DAUDU/cR9SBRNMHW14=
+
+Name: assets/bin/Data/9f8494272ec0d364fb4e1af6b1c267fa
+SHA1-Digest: nVW3XN5n01WEzghDKhIHNsv0PzQ=
+
+Name: assets/bin/Data/Managed/Assembly-CSharp-firstpass.dll
+SHA1-Digest: f0swT6r8WgcG1UPAnhMLBOtfOsE=
+
+Name: assets/bin/Data/Managed/Assembly-CSharp.dll
+SHA1-Digest: j+XokbV4pg2rO8jyYDvBHbuKiT4=
+
+Name: assets/bin/Data/Managed/Mono.Security.dll
+SHA1-Digest: S8MTFFGuTHPmz4cGHfgdCPYDnWw=
+
+Name: assets/bin/Data/Managed/System.Core.dll
+SHA1-Digest: Yf9/oE0wHEDdaFGVJkdWEBf+i4o=
+
+Name: assets/bin/Data/Managed/System.dll
+SHA1-Digest: VNyYVoKcfxBiy39/GUqSpzTW0ko=
+
+Name: assets/bin/Data/Managed/UnityEngine.AIModule.dll
+SHA1-Digest: +8AulPxr4BJhC2DNAPQOLhT1OTs=
+
+Name: assets/bin/Data/Managed/UnityEngine.ARModule.dll
+SHA1-Digest: ZktxABTKugogY2CJ9u3R43M5+MQ=
+
+Name: assets/bin/Data/Managed/UnityEngine.AccessibilityModule.dll
+SHA1-Digest: qeb5mxLw7HPyQElp8DEnx2vS2Ok=
+
+Name: assets/bin/Data/Managed/UnityEngine.AnimationModule.dll
+SHA1-Digest: FgKIO+t/xHPTefDPNuzrqbS4/c0=
+
+Name: assets/bin/Data/Managed/UnityEngine.AssetBundleModule.dll
+SHA1-Digest: PGhmDcqdwhlKYuhM/jb/wQMgeRY=
+
+Name: assets/bin/Data/Managed/UnityEngine.AudioModule.dll
+SHA1-Digest: E71KG/u+pfqpWF8pe7T1EGE2N8E=
+
+Name: assets/bin/Data/Managed/UnityEngine.BaselibModule.dll
+SHA1-Digest: s4xDdRDUYr63iE2QUsv5+B4O9EM=
+
+Name: assets/bin/Data/Managed/UnityEngine.ClothModule.dll
+SHA1-Digest: F0L2tKJVlF+IpoacgFdVCzcMlHE=
+
+Name: assets/bin/Data/Managed/UnityEngine.CloudWebServicesModule.dll
+SHA1-Digest: w5fjX+8O7Lh/mojxjDsehgLyG8w=
+
+Name: assets/bin/Data/Managed/UnityEngine.CoreModule.dll
+SHA1-Digest: VGziotULAndlRAEev5PhQ78B7FM=
+
+Name: assets/bin/Data/Managed/UnityEngine.CrashReportingModule.dll
+SHA1-Digest: pzSHWWToenrueiMjs9JYxQzP65g=
+
+Name: assets/bin/Data/Managed/UnityEngine.DirectorModule.dll
+SHA1-Digest: U9jeHKYQu15u7oelYTD6GNI6l5g=
+
+Name: assets/bin/Data/Managed/UnityEngine.FacebookModule.dll
+SHA1-Digest: j3OJ4puwNpFTTKTLR7ndJUKcs+U=
+
+Name: assets/bin/Data/Managed/UnityEngine.GameCenterModule.dll
+SHA1-Digest: DUTehdqAXF+e1/XypKTZ9iKQvSQ=
+
+Name: assets/bin/Data/Managed/UnityEngine.GridModule.dll
+SHA1-Digest: UDqDqjn3lLMYeQ71NxZKoQ20XTI=
+
+Name: assets/bin/Data/Managed/UnityEngine.HotReloadModule.dll
+SHA1-Digest: JE/n66/E2/AuN8UyfFpzv9HDxWc=
+
+Name: assets/bin/Data/Managed/UnityEngine.IMGUIModule.dll
+SHA1-Digest: 2bPorNbT1+s0hIKD09DySDodois=
+
+Name: assets/bin/Data/Managed/UnityEngine.ImageConversionModule.dll
+SHA1-Digest: 8VtZoAYu/BCJjuY78KkrPFCSBbE=
+
+Name: assets/bin/Data/Managed/UnityEngine.InputModule.dll
+SHA1-Digest: 7FIS8NCMM8DYRMQMBwxltpwHzwk=
+
+Name: assets/bin/Data/Managed/UnityEngine.JSONSerializeModule.dll
+SHA1-Digest: mtxZ0lq3N7n+wHJ5BEX2m8a3Ey4=
+
+Name: assets/bin/Data/Managed/UnityEngine.Networking.dll
+SHA1-Digest: sWATJZXNzYsGBW+t3jA2RfKglQg=
+
+Name: assets/bin/Data/Managed/UnityEngine.ParticleSystemModule.dll
+SHA1-Digest: Sqqh8JO6K8SC1O+KDAGukRHtt6w=
+
+Name: assets/bin/Data/Managed/UnityEngine.ParticlesLegacyModule.dll
+SHA1-Digest: erIV290LMJwrNLyqpnnNOtMudeQ=
+
+Name: assets/bin/Data/Managed/UnityEngine.PerformanceReportingModule.d
+ ll
+SHA1-Digest: 0qn451rlrDv5nQA2PfHMNDPECTY=
+
+Name: assets/bin/Data/Managed/UnityEngine.Physics2DModule.dll
+SHA1-Digest: AUkpCRvy//8JC0VJj57JseNpPM8=
+
+Name: assets/bin/Data/Managed/UnityEngine.PhysicsModule.dll
+SHA1-Digest: msPXrHmk/Fm5OjDHc7JSDJeGfBg=
+
+Name: assets/bin/Data/Managed/UnityEngine.ScreenCaptureModule.dll
+SHA1-Digest: X99H1baFwuibXkonwunOJJhFINk=
+
+Name: assets/bin/Data/Managed/UnityEngine.SharedInternalsModule.dll
+SHA1-Digest: zSEWZhT+P5aOCSulwYOQpsvzmBs=
+
+Name: assets/bin/Data/Managed/UnityEngine.SpatialTracking.dll
+SHA1-Digest: ytO8fnTW9/ktnJec32s2Oq4IFAg=
+
+Name: assets/bin/Data/Managed/UnityEngine.SpatialTrackingModule.dll
+SHA1-Digest: xVIyMVpjbkc131N8GnWWy/hOBlY=
+
+Name: assets/bin/Data/Managed/UnityEngine.SpriteMaskModule.dll
+SHA1-Digest: /VtSz4+4MhJJGWAwGd53vJNvNNo=
+
+Name: assets/bin/Data/Managed/UnityEngine.SpriteShapeModule.dll
+SHA1-Digest: NyvO/fWz3qhcIAuxVUlcsEhbaec=
+
+Name: assets/bin/Data/Managed/UnityEngine.StyleSheetsModule.dll
+SHA1-Digest: XAnvuwnQqPb88iPiFdEmrY0cMJg=
+
+Name: assets/bin/Data/Managed/UnityEngine.SubstanceModule.dll
+SHA1-Digest: jsoDVXFajnOPM8kRShkffQBYfWA=
+
+Name: assets/bin/Data/Managed/UnityEngine.TLSModule.dll
+SHA1-Digest: 9qH+4SEAzJRvO7+FZjKJ587REB8=
+
+Name: assets/bin/Data/Managed/UnityEngine.TerrainModule.dll
+SHA1-Digest: erpncucZqo+Kep75p/QdL7RDOpI=
+
+Name: assets/bin/Data/Managed/UnityEngine.TerrainPhysicsModule.dll
+SHA1-Digest: PdhyK6LgsxF7OlFv027DK5IVyvg=
+
+Name: assets/bin/Data/Managed/UnityEngine.TextRenderingModule.dll
+SHA1-Digest: ny89Jrc9y55+B6nAMiFMxQsG4Hc=
+
+Name: assets/bin/Data/Managed/UnityEngine.TilemapModule.dll
+SHA1-Digest: xIRS9ZruJu813URrlg1fFbmCu2I=
+
+Name: assets/bin/Data/Managed/UnityEngine.Timeline.dll
+SHA1-Digest: S+cuzyVzlYq9Z+OiDVVMHTTqL0o=
+
+Name: assets/bin/Data/Managed/UnityEngine.TimelineModule.dll
+SHA1-Digest: LF2mJ1rHPuB13YhjQw+8DqfVEyk=
+
+Name: assets/bin/Data/Managed/UnityEngine.UI.dll
+SHA1-Digest: RMV0lZ0vmUVINq6obJXdRo5u4vY=
+
+Name: assets/bin/Data/Managed/UnityEngine.UIElementsModule.dll
+SHA1-Digest: NI64jtoBj9eNZeuegUFlglC1Y74=
+
+Name: assets/bin/Data/Managed/UnityEngine.UIModule.dll
+SHA1-Digest: nZa3ZLkqRHBexi7lx8uGAW3KfyU=
+
+Name: assets/bin/Data/Managed/UnityEngine.UNETModule.dll
+SHA1-Digest: DM4lArWsa7sJDP7UK8ahi/39F7A=
+
+Name: assets/bin/Data/Managed/UnityEngine.UmbraModule.dll
+SHA1-Digest: xUN+Fy2052Gl3fPS/2NbpqLjbcg=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityAnalyticsModule.dll
+SHA1-Digest: akFmyrAP63MqGhXljtB4q6wGqIw=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityConnectModule.dll
+SHA1-Digest: RRJ4Jr4O+ZJjVIVu9QIhYt/2NkM=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityWebRequestAssetBundleMo
+ dule.dll
+SHA1-Digest: ph9tzNMafje9BJ7SOToJlz4YqKY=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityWebRequestAudioModule.d
+ ll
+SHA1-Digest: eMd1mmeVCXAUIbE35zqhRWYE0PY=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityWebRequestModule.dll
+SHA1-Digest: Q6CntCzynfTiRUqP+gZz14erTSo=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityWebRequestTextureModule
+ .dll
+SHA1-Digest: Vr1bz3IMbpbxuhgOb5OkTc58bZ0=
+
+Name: assets/bin/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll
+SHA1-Digest: le44SngXhNS0HQ2AmKacdpUkp/I=
+
+Name: assets/bin/Data/Managed/UnityEngine.VRModule.dll
+SHA1-Digest: i3Sd7yvgFPaWl5Lyjk3gewW0UUA=
+
+Name: assets/bin/Data/Managed/UnityEngine.VehiclesModule.dll
+SHA1-Digest: c6Nj5FJ15qBnuLLP/rfC5A50qj0=
+
+Name: assets/bin/Data/Managed/UnityEngine.VideoModule.dll
+SHA1-Digest: sUeN0D+EYSj5j/zdIFo4mOtq+8o=
+
+Name: assets/bin/Data/Managed/UnityEngine.WebModule.dll
+SHA1-Digest: CduEujElHe6MuImcfpWVJMS/kJo=
+
+Name: assets/bin/Data/Managed/UnityEngine.WindModule.dll
+SHA1-Digest: 2E5Te43RaN9fWxlKJpcVE+hEpmk=
+
+Name: assets/bin/Data/Managed/UnityEngine.XRModule.dll
+SHA1-Digest: Ed2h45NxDNgFmUisSbdRfhVZEOc=
+
+Name: assets/bin/Data/Managed/UnityEngine.dll
+SHA1-Digest: +selK7fIuD0WhSTG4MRwP/jcfPw=
+
+Name: assets/bin/Data/Managed/mscorlib.dll
+SHA1-Digest: GdKBvGgJiqEZogMnW59j/aCVL6o=
+
+Name: assets/bin/Data/Resources/unity_builtin_extra
+SHA1-Digest: +VSK4PV7dmDH4dvNn3Epbz+2jeI=
+
+Name: assets/bin/Data/a3357a6a9f733f249bb00d267c57324e
+SHA1-Digest: ozgRJpHoDKnphPz+OXunfAZ8YWQ=
+
+Name: assets/bin/Data/a3d4edf93af064547b7f936b64f6c71c
+SHA1-Digest: JVIMVDwTpwFqkh6rpa3GJMxCRw0=
+
+Name: assets/bin/Data/a40e342efbf33cf4eadab672fb1ac92c
+SHA1-Digest: 33o6DLCvrt2m2xvRJEXs7FAfiaM=
+
+Name: assets/bin/Data/a475917e55ee73c4ebf60688f5e32bac
+SHA1-Digest: BQH+P9AFbig4sBk/mJ+uP3I2TPY=
+
+Name: assets/bin/Data/a54a3db4ed35e1544b912cf1b3c8f433
+SHA1-Digest: p5fz1h1XElEHaauzTvdq5kgintM=
+
+Name: assets/bin/Data/a6205273a24000a4f8eba621982e4214
+SHA1-Digest: Q0LB93s8c7X0ylXuqyj+k/BYHqk=
+
+Name: assets/bin/Data/a69a2fce1a5d77c478b6f9364da1ddf0
+SHA1-Digest: Cng56yvTo/Q0TSO/eNo33MX3+n8=
+
+Name: assets/bin/Data/abcd9d3efa30504489af21e0157f51d5
+SHA1-Digest: 1ScpUtSKgoidZw4FAgEdgQPooOA=
+
+Name: assets/bin/Data/ac0210f826e5a95448527199371f5100
+SHA1-Digest: 9K97T0mHgyFrXcS+qiCtj6gGdLo=
+
+Name: assets/bin/Data/ae00a137ca0704b48b2633e3256ec549
+SHA1-Digest: ap1xs7BPbnaLZYxQ/YGRMuQonw4=
+
+Name: assets/bin/Data/ae45cbcf2e9e83448a08ab511ee4ad96
+SHA1-Digest: cahTVS/PVtoP7ZwNrAmsDKsfif4=
+
+Name: assets/bin/Data/ae721e7310ad104488843fff12c1a652
+SHA1-Digest: jvYImBrjeHcYvR//ZpxaiBZr3aI=
+
+Name: assets/bin/Data/aebca2bb6ab76ed48b414f8b5094209e
+SHA1-Digest: CwL/3r1hxrMPZUMMLbNg55UCej0=
+
+Name: assets/bin/Data/af77b38c425474d479b1f8d2db09c8c6
+SHA1-Digest: TyQPn+4ZSUcVFxAjnrGaUQaqnAE=
+
+Name: assets/bin/Data/b027bf107a4e2584a961de0b01687496
+SHA1-Digest: w52WSiNllxF5uyBZVIWMGSQaFM4=
+
+Name: assets/bin/Data/b045a0c7454f85a4ba7d4ee99c3e6a87
+SHA1-Digest: wvuIMhKkzqo2fycMGmRynFSzzD8=
+
+Name: assets/bin/Data/b15923a598368e440bc0274100d13ea8
+SHA1-Digest: T01B5C06wABgW+vMSBGefzoGl+w=
+
+Name: assets/bin/Data/b4bcbd3259091c44e9f70da87a9b570e
+SHA1-Digest: Rjr02O9qiXvD8vcsVx9TPgifXEA=
+
+Name: assets/bin/Data/b4f0c687369cb4b49ba9217645228f56
+SHA1-Digest: i4KZpTtiVsizB1gQo5KXWf5ZomI=
+
+Name: assets/bin/Data/b51f8b02a6359004c8a9196b7b674e33
+SHA1-Digest: xrUsFVpDMdQsW1O4JL5ztV5ZUMU=
+
+Name: assets/bin/Data/b6ce5e560244ade41b11d29ddcf1e466
+SHA1-Digest: 9udV0377KVAedGr7tzVeMfCRYw8=
+
+Name: assets/bin/Data/b6e09137b775c2240a82ed7dbd1b1e93
+SHA1-Digest: qi752W5BPkUohLGolc7S74MB5pc=
+
+Name: assets/bin/Data/b8b6f0ea5ea53954fa06858d5fce969d
+SHA1-Digest: 18xmzcy2xrMQyFgzf83WkUZbuyM=
+
+Name: assets/bin/Data/ba1a421b2b44a004d9412b017d52d478
+SHA1-Digest: YkaoBXx/kABfAy/B3bMTYF3SYTc=
+
+Name: assets/bin/Data/bb0c04f50562d384a9a3f1b7f11f6b05
+SHA1-Digest: L7LqJjCc9Z4Laa7SSF5WcOpXIn0=
+
+Name: assets/bin/Data/bd8f32f8756abd842b3f96326e4c1d03
+SHA1-Digest: 28Y9EH/dUgGa3/HzlsbcE4QqyeU=
+
+Name: assets/bin/Data/bdff0f60ad45e9041b2fd83ee58d9f06
+SHA1-Digest: lSKNnZGsL/IwregC2eZVLa7KuRA=
+
+Name: assets/bin/Data/bf2a6137741d67c45a7febe7ddc3950a
+SHA1-Digest: MRp5vD/iPjPKiat0y5dVa1kcQb4=
+
+Name: assets/bin/Data/boot.config
+SHA1-Digest: Q/DjmiXzL+y9QDFsO5anzHDEf/E=
+
+Name: assets/bin/Data/c060111224c221a4e870a7a8f3eec084
+SHA1-Digest: u0xoQBYHDlwLcg1wlJqLOa0k18w=
+
+Name: assets/bin/Data/c11924960db5f5246a263f4865dcacb4
+SHA1-Digest: 3fW3wnV9/Ouo01/KaRulvvXomBA=
+
+Name: assets/bin/Data/c2b864ee757445a4a9953e6b2dfd9e6d
+SHA1-Digest: LxfWWe6Y/ho144tXETZ3jc1pOpQ=
+
+Name: assets/bin/Data/c38814bb2ae59425798ddcd9de918b3e
+SHA1-Digest: bwC0QS0KvvjrVgSaAINb0SPa3I4=
+
+Name: assets/bin/Data/c45ae411b363c4e129f6112a47a44ae8
+SHA1-Digest: aj/8VYBhlks4pyEt9OwN8DT5HMY=
+
+Name: assets/bin/Data/c6f0a54b57264504483664f18d72a269
+SHA1-Digest: 2xKshcQzT9SvdoRHw7Dj3MFypEc=
+
+Name: assets/bin/Data/c8d5a9e234684d542ad6edff7515d135
+SHA1-Digest: aUlAKSc/ZbeoWKyuZlVnNaQyw/I=
+
+Name: assets/bin/Data/c911b874a6f9ee849ac1705400d79f1e
+SHA1-Digest: mtdzdm5sXl6F+BNn5k8pRuZcfww=
+
+Name: assets/bin/Data/c9c148c1a12a7d74193a9bd96e73d95e
+SHA1-Digest: exq/3l/9iRpkqNVPOF1j6PhuW98=
+
+Name: assets/bin/Data/ca0212f308ad8fd45841c22dc4fffb2b
+SHA1-Digest: f0L6cH2OfJxypiclAEQJgB1xyuE=
+
+Name: assets/bin/Data/cad46ff7a938f4993858836dcf008678
+SHA1-Digest: AQqKdt6XzbQPpWxHUfkmkIT1rto=
+
+Name: assets/bin/Data/cad46ff7a938f4993858836dcf008678.resource
+SHA1-Digest: HgaPC4uXfnyQw/CIl7Vtk2p3u1U=
+
+Name: assets/bin/Data/cafdceb9c8316cd4ebc55e2253c188c6
+SHA1-Digest: B08oSlJvM4JcV33uWFqOYt9bvZM=
+
+Name: assets/bin/Data/cb2ac7acbe4d3f749929af217ac8e242
+SHA1-Digest: HN3itFHgCjgd0U0q0ezGtCirz/M=
+
+Name: assets/bin/Data/cc15382cd5d4add4188c95389a506283
+SHA1-Digest: StBiCRDBdVc2h4tLemog6MbMIF8=
+
+Name: assets/bin/Data/d05ee17cfd8629d48a6ffb1bf03e24c4
+SHA1-Digest: JEF3sQPv0d46DXhWNCwGBMMIXKM=
+
+Name: assets/bin/Data/d1b7e28f58c0aed45aa6495e24d593f6
+SHA1-Digest: XtBHa1eSMmQwP+E2bjjmfPpNKkc=
+
+Name: assets/bin/Data/d1e2666534e194745b9c0309a1db27f9
+SHA1-Digest: Vxv4Cp3e4RLWMVEnTC6ORS7Gy5w=
+
+Name: assets/bin/Data/d1f5513ffb46cb342b33ee015c479771
+SHA1-Digest: RSFBWltvEK6wxlTOSljIxTt9R1s=
+
+Name: assets/bin/Data/d20986f9c4addc94e9e1943d388ef307
+SHA1-Digest: lI4obENazwSbok68TVJqaNRCbl8=
+
+Name: assets/bin/Data/d272025e043890a478dde19fcde14e88
+SHA1-Digest: N04Z2fvVGUdZs2yEdHPK1FgAnHI=
+
+Name: assets/bin/Data/d395fbb38accbda46b176582fd12cfe5
+SHA1-Digest: riwv3NmxieHtTzJnePsN/MAEjso=
+
+Name: assets/bin/Data/d55087a49d0814b00ad7c4291c26cd76
+SHA1-Digest: F7CLieD9HNUAKmN6umi4gmvsYTM=
+
+Name: assets/bin/Data/d754a3e88a8e4bb4f85cbcdb7faa90f8
+SHA1-Digest: RgLxqtwPqq4OQAw0csgCeAkXeZQ=
+
+Name: assets/bin/Data/d7fbb354f84e3cb42ab8a11613eac52e
+SHA1-Digest: yhi0UAZSNB2T+jyiVYnlZeCYMzw=
+
+Name: assets/bin/Data/dbd35695d7885ba41ac587bf779219cd
+SHA1-Digest: BfTOY0h7CJvuG9OjFeHY0hS53/c=
+
+Name: assets/bin/Data/dc4e8134c4f1a91478ce99d6a3aca649
+SHA1-Digest: 8b8vhkL1rMxlpwVkR7zCpgBz1GU=
+
+Name: assets/bin/Data/ddf9972f58b16b94a9a73369401a5e80
+SHA1-Digest: 3j+bWjm0Xpct0GwfAIwqDi9d8n0=
+
+Name: assets/bin/Data/ddf9dcd08c28c4a4f9e1f41303ab94c7
+SHA1-Digest: v11qHOOylJc22yChsC42eoycClc=
+
+Name: assets/bin/Data/df574a0f75dcb1647b0ff6466c1b8938
+SHA1-Digest: bUgJzxVrLk+dXDsZoPxHrbBAeWo=
+
+Name: assets/bin/Data/e1d15698cf22bc044877ecd2922856a6
+SHA1-Digest: /O3wjSawJIYGnYfAEH6IPiDvu4A=
+
+Name: assets/bin/Data/e235b2ff6c0dd7f4d87075d2bb38cf07
+SHA1-Digest: qNn9FfWosBEokX8CtulU0BPCGYA=
+
+Name: assets/bin/Data/e3a411931171b2641911ed6e55ac2e86
+SHA1-Digest: RXgwm17/dsnatraOp6V+oEZ70zo=
+
+Name: assets/bin/Data/e3c97736ccb868f40a52166960d4a3b0
+SHA1-Digest: MVKv5BasSIX9N5vk9MN3oZQisu0=
+
+Name: assets/bin/Data/e434aea1c1c85db4382394f0a40e4b89
+SHA1-Digest: 5QZ9k2q01R6GTQp1CItd0YbdQE0=
+
+Name: assets/bin/Data/e52a5ee86c8cc8d4d8c2aa836a42458c
+SHA1-Digest: jjxtPG98Oe3FmAZz+XG4zGNBfyM=
+
+Name: assets/bin/Data/e5bf86f670405429e9fb2f38ac70cd3a
+SHA1-Digest: kV1GcAXAwTg/EGoDwUTvJgI9yA0=
+
+Name: assets/bin/Data/e65dad083ec8b4b9b9fb7a68d4ad7f7c
+SHA1-Digest: Ckva/E9lKMKNEl+yk4wNCzH3UFs=
+
+Name: assets/bin/Data/e66c96741b3a5ca438906bd7b9c93b01
+SHA1-Digest: +XNOlMnhuKxkxGbsGdwDtUnRfqE=
+
+Name: assets/bin/Data/e67ebb2b135438b43a7c881b7438fe7e
+SHA1-Digest: CS/C1xs82+/FNASh+iP68XMjR2A=
+
+Name: assets/bin/Data/e8d03ef5bb1ef7a48a6cec0d0cafe360
+SHA1-Digest: 77ZEgV/TDqXjtVtz7Nq/2a+Iv7k=
+
+Name: assets/bin/Data/ea55ad0ed2e279c479b598e9c6497a1d
+SHA1-Digest: F6Iycku663LPXtzJZCZ2ME9YrhY=
+
+Name: assets/bin/Data/ea8d6aac6d021874ab0b355161f993a3
+SHA1-Digest: G/5/0QzsoZVCpGPDbdS143aF1lo=
+
+Name: assets/bin/Data/ec9d878c0bc633744a7cfb12790bffc9
+SHA1-Digest: GHJga5d4PuDCEj7ED/tmQ2lK/Vg=
+
+Name: assets/bin/Data/ed028b1a2cdbf8e43997195de70090da
+SHA1-Digest: sX5DDs1kOy/xM+H05Pi6fyMAjsA=
+
+Name: assets/bin/Data/eef7e8c6890f1324993520384e8c6367
+SHA1-Digest: H4T4qGMyg2ooaLuqFoKC9ArPD5k=
+
+Name: assets/bin/Data/ef0d94889eabfef42844cac7c6af8096
+SHA1-Digest: ps1kt1BJncBl/IgC9livv2Qxjeo=
+
+Name: assets/bin/Data/efa1cd6f4bd8e6a43805640d69cbba75
+SHA1-Digest: Umy3fjreuZS3W3acXNd+CeSWvtY=
+
+Name: assets/bin/Data/f01e2b0e813ff8d45be11a5ec8c1c7ed
+SHA1-Digest: 9fdOGRoYWI3M9siBLhoqXXw3KDY=
+
+Name: assets/bin/Data/f18ab0be3d9e7fc4c90967abe12b1870
+SHA1-Digest: fiSR6UyP4qm4NHsu3tawFHY1jNo=
+
+Name: assets/bin/Data/f445e82ffc67b8440b56bdd8eccb5ebe
+SHA1-Digest: mF2sfl9QDc2homYSoAyKSkO9y9M=
+
+Name: assets/bin/Data/f6836b816ba6e2044a75ba5d3c597996
+SHA1-Digest: dd5iScxGYI2iiTkJwID6sbyjcxY=
+
+Name: assets/bin/Data/f68a8f7ffc0eb7a4190ccf0dae7120d5
+SHA1-Digest: 47vLW7PeXJsxw+6oY8RaegUsilc=
+
+Name: assets/bin/Data/f8722a4221c40a44baee039aece127fc
+SHA1-Digest: IaCB1OjWUu1Y6Z1ezwI4ZNm7fd4=
+
+Name: assets/bin/Data/f8fc1910c6026a540a36109d8a759024
+SHA1-Digest: 2QEv6KLENMqD4i0tdw6+ctCDXr8=
+
+Name: assets/bin/Data/faa52be162a1e0c47bb31eb39db25719
+SHA1-Digest: kRtuqXDz8kz007+m4lBN5qWeY6s=
+
+Name: assets/bin/Data/fcf889ab77203b947af76c7442085a9f
+SHA1-Digest: V7jlELvKeQrFvAFRQiOWGh4gqJE=
+
+Name: assets/bin/Data/fe21e52e29b6eb94eaba7bf4f3c85a5c
+SHA1-Digest: TnfFxqUg+BWcwdchm6Sgin0XIRo=
+
+Name: assets/bin/Data/fee312fb25082104d8387a3f7c0f9332
+SHA1-Digest: fgf42OWV7UAtecJwMAEq+zKtMTg=
+
+Name: assets/bin/Data/globalgamemanagers
+SHA1-Digest: v+7MHqnLyZgbyihDpoS17+XRbqQ=
+
+Name: assets/bin/Data/globalgamemanagers.assets
+SHA1-Digest: sMIvSfnKsIFZbQX0M7ffIxRuh/M=
+
+Name: assets/bin/Data/level0
+SHA1-Digest: 3+lSvms4qBnAHLS7EKIHDOeS42M=
+
+Name: assets/bin/Data/level1
+SHA1-Digest: JAYyqQYlfHx47hiC/63jlMVjoTQ=
+
+Name: assets/bin/Data/sharedassets0.assets.split0
+SHA1-Digest: FcfPwRrUAYjwmiuBU3qv2m3TlAI=
+
+Name: assets/bin/Data/sharedassets0.assets.split1
+SHA1-Digest: VMSID7VWkE4E/k371xhhY0KNmIY=
+
+Name: assets/bin/Data/sharedassets1.assets.split0
+SHA1-Digest: Va5JDmO+JQiaJJIZmrM2+csqom8=
+
+Name: assets/bin/Data/sharedassets1.assets.split1
+SHA1-Digest: H/2JLsQ2AYJ57+pzP99VUbADBcg=
+
+Name: assets/bin/Data/sharedassets1.assets.split10
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/sharedassets1.assets.split11
+SHA1-Digest: 5bhqEOB94BbAFKdYlX2MVGXZfL0=
+
+Name: assets/bin/Data/sharedassets1.assets.split12
+SHA1-Digest: Q9XPWguP8W6W+zsOvrTbAlejZsU=
+
+Name: assets/bin/Data/sharedassets1.assets.split13
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/sharedassets1.assets.split14
+SHA1-Digest: ZNGjECiClZ86T4LR4kIPBIbea3U=
+
+Name: assets/bin/Data/sharedassets1.assets.split15
+SHA1-Digest: UaKOM9iTx9sgjuJmT6cGtP9C4O0=
+
+Name: assets/bin/Data/sharedassets1.assets.split16
+SHA1-Digest: dC0PSMLTKobjIIEK9nGbEXuCZaY=
+
+Name: assets/bin/Data/sharedassets1.assets.split17
+SHA1-Digest: LgYrD8nHWexwHXezO/NrInVU/Qk=
+
+Name: assets/bin/Data/sharedassets1.assets.split18
+SHA1-Digest: c07GFfl2OxJOhldfLSwMXd/orlo=
+
+Name: assets/bin/Data/sharedassets1.assets.split19
+SHA1-Digest: TPG6zGNGWKzf2ht6CSkfLhbWn14=
+
+Name: assets/bin/Data/sharedassets1.assets.split2
+SHA1-Digest: U75qru8qmVLpOiroi6t10x2bbDA=
+
+Name: assets/bin/Data/sharedassets1.assets.split20
+SHA1-Digest: uYChWrmW1nCpChRq1RzsVFF6I/s=
+
+Name: assets/bin/Data/sharedassets1.assets.split21
+SHA1-Digest: +r4P1dGFTumEYMr7ZAn0XnIPKE4=
+
+Name: assets/bin/Data/sharedassets1.assets.split22
+SHA1-Digest: D/4IcnFczSJWyGliq4eSGC9GNOo=
+
+Name: assets/bin/Data/sharedassets1.assets.split23
+SHA1-Digest: hfypNv+Di1E+p3qTgkimnYpT8Pw=
+
+Name: assets/bin/Data/sharedassets1.assets.split24
+SHA1-Digest: nWF/IHaInV9maggJmpXq/KFl4UY=
+
+Name: assets/bin/Data/sharedassets1.assets.split25
+SHA1-Digest: yMgEs1g9pK+CXWCJSLL1S1heG88=
+
+Name: assets/bin/Data/sharedassets1.assets.split26
+SHA1-Digest: SLeYX0KzRyl9/EdQbF91O9b391w=
+
+Name: assets/bin/Data/sharedassets1.assets.split27
+SHA1-Digest: zqn/jS1KVlwELvNNy9Eyszzd/NE=
+
+Name: assets/bin/Data/sharedassets1.assets.split28
+SHA1-Digest: QzmCdsVIejDxTaJkfQe1RnLmxNQ=
+
+Name: assets/bin/Data/sharedassets1.assets.split29
+SHA1-Digest: mMByZb0OmorHUlV1B8y/8TV/YOo=
+
+Name: assets/bin/Data/sharedassets1.assets.split3
+SHA1-Digest: jw/KyJ7lyvY7r8dFrZDLNKyl5eo=
+
+Name: assets/bin/Data/sharedassets1.assets.split30
+SHA1-Digest: gR5hPx2QYC7ojJbsQ1WWBmaxJCY=
+
+Name: assets/bin/Data/sharedassets1.assets.split31
+SHA1-Digest: du0KiydEYahUnUYyBq7m8VJIheo=
+
+Name: assets/bin/Data/sharedassets1.assets.split32
+SHA1-Digest: O8zGeYeq4Lsa7PQk2wNq8ovi2Hg=
+
+Name: assets/bin/Data/sharedassets1.assets.split33
+SHA1-Digest: bOPsIfNN/eldarAluzWhdXbIpz8=
+
+Name: assets/bin/Data/sharedassets1.assets.split34
+SHA1-Digest: wvGlVRsjm/iBBDvGObGb4682j8Q=
+
+Name: assets/bin/Data/sharedassets1.assets.split35
+SHA1-Digest: z8WNuTeb99cfO4HA/I2TRMn/9yc=
+
+Name: assets/bin/Data/sharedassets1.assets.split36
+SHA1-Digest: E4UDKP+YeB/Sxa+a3lxNQHbnugo=
+
+Name: assets/bin/Data/sharedassets1.assets.split37
+SHA1-Digest: P4EYtEg2/2+D0Gpd13wlEejo25A=
+
+Name: assets/bin/Data/sharedassets1.assets.split38
+SHA1-Digest: u3WRMwj+zsYUAkGwhNcZFvuIkl4=
+
+Name: assets/bin/Data/sharedassets1.assets.split39
+SHA1-Digest: oAM2PhouhNQOJwmIZAM/H+jdwKI=
+
+Name: assets/bin/Data/sharedassets1.assets.split4
+SHA1-Digest: Hs/jb19L/cSRuAOVagR/TaH5uss=
+
+Name: assets/bin/Data/sharedassets1.assets.split40
+SHA1-Digest: gpnTkEZTASKMeo/Pi4RJ5V36aYM=
+
+Name: assets/bin/Data/sharedassets1.assets.split41
+SHA1-Digest: V3H3DsavTc/m0vpXe2PdIGkCFqU=
+
+Name: assets/bin/Data/sharedassets1.assets.split42
+SHA1-Digest: jaJOald1C1Z5gkkMftKo0II9n7U=
+
+Name: assets/bin/Data/sharedassets1.assets.split43
+SHA1-Digest: VSGRev7HrXEVWv90iypBfuuGaLM=
+
+Name: assets/bin/Data/sharedassets1.assets.split5
+SHA1-Digest: VMLUSHNnqPSeTf64elAnHYZWdTI=
+
+Name: assets/bin/Data/sharedassets1.assets.split6
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/sharedassets1.assets.split7
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/sharedassets1.assets.split8
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/sharedassets1.assets.split9
+SHA1-Digest: zH4eAgQAIo8l0sfcnk4St+rMxiw=
+
+Name: assets/bin/Data/unity default resources
+SHA1-Digest: AdO/JAVEKr8uqEh9pTefn88REU4=
+
+Name: assets/cl_close_video_28px.png
+SHA1-Digest: mVo1Be8cZBTcJb0hd0r4UAK3f2k=
+
+Name: assets/cl_close_video_56px.png
+SHA1-Digest: FZ0qWXA59ZWuzsYn7UkDVD7DTsg=
+
+Name: assets/cl_close_video_85px.png
+SHA1-Digest: xI0q+9psCbgACF8KaOSU5GRzuLY=
+
+Name: assets/cl_close_webview_60px.png
+SHA1-Digest: D0eIY8D6JGdOUp/cYdNUX8pqxEE=
+
+Name: assets/cl_sound_off_28px.png
+SHA1-Digest: jcxP0cYEEQPec+IZfo3+47KM4GA=
+
+Name: assets/cl_sound_off_56px.png
+SHA1-Digest: 7dnnoQBpGlHmG77KRTYn5otQkYI=
+
+Name: assets/cl_sound_off_85px.png
+SHA1-Digest: UPq4kiQp14WuBh2iRBdiOISF71g=
+
+Name: assets/cl_sound_on_28px.png
+SHA1-Digest: TXMow4mgvGj71ZGxHkkYJtf01pc=
+
+Name: assets/cl_sound_on_56px.png
+SHA1-Digest: xh3ILbTQSbBPh/deVBJ5kTPBv30=
+
+Name: assets/cl_sound_on_85px.png
+SHA1-Digest: ShcGpd2Bl2UjgUxm8n5ptCd2wR0=
+
+Name: assets/gdt_plugin/gdtadv2.jar
+SHA1-Digest: bjcjUsyePJUR80sEhFjbnK8SjEI=
+
+Name: assets/logo-yomob.png
+SHA1-Digest: D0njcq7W0gRUGyHlG6o8uSYBddQ=
+
+Name: assets/shenqi_close.png
+SHA1-Digest: 3Xnnqi2hsqwT1lI7P/bPDCT6Ito=
+
+Name: assets/tg_close.png
+SHA1-Digest: FRHYVyRbV2/dW0VWmqDEV2piWKo=
+
+Name: assets/tg_cta.png
+SHA1-Digest: FYgV15l750gcWx/uNP02vxcWIU8=
+
+Name: assets/tg_gray.png
+SHA1-Digest: UImcgvZsGDdADo+jJzQRgDy5hco=
+
+Name: assets/tg_mute_off.png
+SHA1-Digest: eOOKdzeRtXkEwBRKk56a7jBwigc=
+
+Name: assets/tg_mute_on.png
+SHA1-Digest: pAWTyMpbDa1ZKUukeiCoo6MKORo=
+
+Name: assets/tg_play_again.png
+SHA1-Digest: rm5LzTW6UymD5C2A7h5WXjg3LDs=
+
+Name: assets/timer_background.9.png
+SHA1-Digest: OrAcBln5wyH535xZvKHUzAHIl/M=
+
+Name: assets/uniplayad_close.png
+SHA1-Digest: 3Me+nr9RkVxbuQX57sz/gdXYqNI=
+
+Name: assets/uniplayad_close_google.png
+SHA1-Digest: kO5HvMqfCmzS2FHP8N91+tauoDQ=
+
+Name: assets/uniplayad_close_old.png
+SHA1-Digest: 3Xnnqi2hsqwT1lI7P/bPDCT6Ito=
+
+Name: assets/uniplayad_close_unity.png
+SHA1-Digest: rkNu6emuEcorrlGA5fC2OaHQ578=
+
+Name: assets/uniplayad_close_vungle.png
+SHA1-Digest: x1pn5BldjpbVHwaXl7lWcVkHeFU=
+
+Name: assets/uniplayad_logo.png
+SHA1-Digest: S5DJ4BwGK5MPs0hZnBmcvMcPIAw=
+
+Name: assets/uniplayad_logo_jl.png
+SHA1-Digest: cbhkm/rome5tzOj6uRPU5f3dX2g=
+
+Name: assets/uniplayad_mute.png
+SHA1-Digest: 0hD6A7oj94A/Oh1ELCzT6RhP9+k=
+
+Name: assets/uniplayad_sound.png
+SHA1-Digest: hdDuJq4qPwD5MCQbkTy1mXkArx8=
+
+Name: classes.dex
+SHA1-Digest: 8o3AnkgChaPUtO3LwCL2E2aDxmA=
+
+Name: lib/armeabi-v7a/libmain.so
+SHA1-Digest: nLuJFadVN12toZ9yePhaLOnq4O4=
+
+Name: lib/armeabi-v7a/libmono.so
+SHA1-Digest: aR+LMssn7aa3RWs33t+NuuLMZjI=
+
+Name: lib/armeabi-v7a/libunity.so
+SHA1-Digest: vaSIyeAnBKB/DVGppzAw5vi7CX4=
+
+Name: res/anim/mintegral_reward_activity_open.xml
+SHA1-Digest: mAbeMOszQ549v01OiZI6SVQmlQM=
+
+Name: res/anim/mintegral_reward_activity_stay.xml
+SHA1-Digest: DM5qfSUZ8cVeRrtjwouVwftrlEw=
+
+Name: res/anim/tt_dislike_animation_dismiss.xml
+SHA1-Digest: d7b9FRfJBW6jaZkvbg6tp9IgV4M=
+
+Name: res/anim/tt_dislike_animation_show.xml
+SHA1-Digest: 26wQ+sYuZ6TXDhK+v+hnEW3b6CE=
+
+Name: res/drawable-hdpi-v4/app_icon.png
+SHA1-Digest: z1TOoEDggKlrOkhyOInDqD8Px5w=
+
+Name: res/drawable-hdpi-v4/app_icon_round.png
+SHA1-Digest: z1TOoEDggKlrOkhyOInDqD8Px5w=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_backward_disabled.png
+SHA1-Digest: UUPxWZQb8cSjtGNOw5xpT2mIoRU=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_backward_nor.png
+SHA1-Digest: 5+/FoJRVf/jw2r23/7KjRu1GH08=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_backward_selected.png
+SHA1-Digest: ObPt57hxFNtRj5KTcssS7bEA50w=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_end_animation.png
+SHA1-Digest: PNJYVg0W+HMWoljgr3Vpdzd+7KE=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_exits_nor.png
+SHA1-Digest: GUtiajI/cbHcXGi2iOg6uXYdnWo=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_exits_selected.png
+SHA1-Digest: 4Azx1M/0dceI1mJAh4Wcl6tMsZI=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_forward_disabled.png
+SHA1-Digest: 2LDgoTsNLZ6G5T/BLTYLMVIBj50=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_forward_nor.png
+SHA1-Digest: 7TJkCdKsHfShgudcrbh1dh9oRvs=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_forward_selected.png
+SHA1-Digest: aw9hfeFbNgQnN1HB8pExZcwj2Uk=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_head.png
+SHA1-Digest: aQJx8ahjfYoY+grqrcOWCC34xmU=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_highlight.png
+SHA1-Digest: 2f/1ZtmoR3oCE6XLcT1BlBzlUkE=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_progress.png
+SHA1-Digest: aQJx8ahjfYoY+grqrcOWCC34xmU=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_refresh_nor.png
+SHA1-Digest: /lDmoiAwxwyR7M9+Ov0ijahssmc=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_refresh_selected.png
+SHA1-Digest: /frY3TJmW0DFpy/Kh1Tr6cfuzOM=
+
+Name: res/drawable-hdpi-v4/mintegral_cm_tail.png
+SHA1-Digest: 2xDsUZG6KGU1RjEPK6H9XriQgjQ=
+
+Name: res/drawable-hdpi-v4/mintegral_interstitial_close.png
+SHA1-Digest: +xsdiF6IwK8ZxIiyCRpQcwsBwFo=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_activity_ad_end_land_des_r
+ l_hot.png
+SHA1-Digest: AQI0cnQDWRW2Fds9sdtaVm93Q/o=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_close.png
+SHA1-Digest: 2hI2NAQWh5x8wadQPYfFfyJVfko=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_end_land_shape.9.png
+SHA1-Digest: iMxOJTSj18zgRVrn+yzec8kJw/M=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_end_pager_logo.png
+SHA1-Digest: A/TyYv8WtkwGwgb580RQAweH0To=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_sound_close.png
+SHA1-Digest: jNeDQnmRj6XEWqRxOoXSKjgeY0I=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_sound_open.png
+SHA1-Digest: +MamiqfR/ce+JWuFqxn8+EA4WjI=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_vast_end_close.png
+SHA1-Digest: 0+IFJbTVGx0L+IeDlSOzzncDNu4=
+
+Name: res/drawable-hdpi-v4/mintegral_reward_vast_end_ok.png
+SHA1-Digest: lLfUQ/4ZJc8jMtw1LP6tQ8npv44=
+
+Name: res/drawable-hdpi-v4/mintegral_video_common_full_star.png
+SHA1-Digest: U+SN2FlXnEXK+OuWa5Wi/T8Ky94=
+
+Name: res/drawable-hdpi-v4/mintegral_video_common_full_while_star.png
+SHA1-Digest: 2IlaAelSuHfF2KCAxHJpohDDOdk=
+
+Name: res/drawable-hdpi-v4/mintegral_video_common_half_star.png
+SHA1-Digest: ThaFZsG2RgqzCiwYUWFB56EALNc=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: D2PhKM51tYZo8a79riJ3XiUD2nc=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: NP77wvGcwseigxPz8Z8jideVqXk=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: ralFi/xjLzZzimSmlAGCFAUgfbE=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: 4j+L3Jzr2U70TU9dUenWhtYe/lU=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: inKyhhyZgO65645KR/OH06l6dAc=
+
+Name: res/drawable-hdpi-v4/ssdk_oks_ptr_ptr.png
+SHA1-Digest: HtWwIWVotDmZpJM95glW2fiOZXg=
+
+Name: res/drawable-ldpi-v4/app_icon.png
+SHA1-Digest: WnJXDT4KrUc7EyIpTKpDngAZfnA=
+
+Name: res/drawable-ldpi-v4/app_icon_round.png
+SHA1-Digest: WnJXDT4KrUc7EyIpTKpDngAZfnA=
+
+Name: res/drawable-mdpi-v4/app_icon.png
+SHA1-Digest: dOuQCbIwH3B9UBZKA2h+TD5I4Uo=
+
+Name: res/drawable-mdpi-v4/app_icon_round.png
+SHA1-Digest: dOuQCbIwH3B9UBZKA2h+TD5I4Uo=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: sUXBSDmIwrVhXMAYtsmpMAdZsVM=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: 58BeVrWmam0XTYtOcBJSh3YmiJQ=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: Wl4jBkhtPS9E+JkWaS0GOyoMbuw=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: qf8Bo3OrZFOkS8OQT2FTwy3VSA8=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: cz2cTpSbxUR34pkCMo3M7a+mSXk=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: g/2qONaapdGPHp5o0Obcz7hq4jg=
+
+Name: res/drawable-xhdpi-v4/app_banner.png
+SHA1-Digest: h0HNKr12soEQqIghofczL7W70RQ=
+
+Name: res/drawable-xhdpi-v4/app_icon.png
+SHA1-Digest: 79WBrTJ6gPoonX8bE9MpGUbdjuc=
+
+Name: res/drawable-xhdpi-v4/app_icon_round.png
+SHA1-Digest: 79WBrTJ6gPoonX8bE9MpGUbdjuc=
+
+Name: res/drawable-xhdpi-v4/mute.png
+SHA1-Digest: ItOD/Mi2ptdImg1eiBSFH6MvOOE=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: dnObiFrk1DvtR5VGgJWQwE6oNeo=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: 9MYmMKRnfwttaoRGc1WDg0jzgyY=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: URz3Lz/tIjMAtXfNHimWcDQLTtQ=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: iJFesSsAAmE1zFB9XbiCZW1cKKU=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: cuJ+cwlm5QO6frAFAjbS9w6zhJ4=
+
+Name: res/drawable-xhdpi-v4/ssdk_auth_title_back.png
+SHA1-Digest: KcOU9zRA4LnWnGrzTb4Jvm+VpMQ=
+
+Name: res/drawable-xhdpi-v4/ssdk_back_arr.png
+SHA1-Digest: IUY7aqtmrVH8jjCnY4NTUBsXuWA=
+
+Name: res/drawable-xhdpi-v4/ssdk_checkboxed.png
+SHA1-Digest: 5VPDSWmrqbaqMgVfclrdHcdLdTo=
+
+Name: res/drawable-xhdpi-v4/ssdk_country_back_arrow.png
+SHA1-Digest: OrWoPYm5OL8YAhpX2pfBCX5oeTk=
+
+Name: res/drawable-xhdpi-v4/ssdk_country_cl_divider.png
+SHA1-Digest: /zgzQC+rJffxalwPZbLHnIWZoT8=
+
+Name: res/drawable-xhdpi-v4/ssdk_country_clear_search.png
+SHA1-Digest: W3gGZZUxnuxo4+5aoUQ5GWkcYhM=
+
+Name: res/drawable-xhdpi-v4/ssdk_country_search_icon.png
+SHA1-Digest: bzs15l9q9tI/Lz4e3u7e2MPjPNE=
+
+Name: res/drawable-xhdpi-v4/ssdk_country_sharesdk_icon.png
+SHA1-Digest: 0SmY+5S/NiFvAss9M0y+fe4JEvo=
+
+Name: res/drawable-xhdpi-v4/ssdk_exception_icon.png
+SHA1-Digest: SR7DVWFW+kmh7XSHaIfYf6USULU=
+
+Name: res/drawable-xhdpi-v4/ssdk_identify_icon.png
+SHA1-Digest: YiKFW2FMWS3Iaea1kmCGQHZ0/Ec=
+
+Name: res/drawable-xhdpi-v4/ssdk_input_bg_focus.9.png
+SHA1-Digest: M/lXN5OH6757riD/y+HkUdYEaYE=
+
+Name: res/drawable-xhdpi-v4/ssdk_left_back.png
+SHA1-Digest: Nohf+aKtBJXYJ5WBEGrl1Z3fEro=
+
+Name: res/drawable-xhdpi-v4/ssdk_load_dot_white.png
+SHA1-Digest: f/St58Cg9g+J+w/TLkCM/J+SGL8=
+
+Name: res/drawable-xhdpi-v4/ssdk_loading.png
+SHA1-Digest: gWRz32H7/hWjDj4CSJ1k2wmBvO4=
+
+Name: res/drawable-xhdpi-v4/ssdk_logo.png
+SHA1-Digest: E2hfyEiGZm3QU4B0U9jhJ8WC0Dk=
+
+Name: res/drawable-xhdpi-v4/ssdk_mobile_logo.png
+SHA1-Digest: a3Go+5Zx18S6H9YYz34w7dgB8pw=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_alipay.png
+SHA1-Digest: hxdgYodbW36y5RGMx5vcXLSAN5Y=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_alipaymoments.png
+SHA1-Digest: hxdgYodbW36y5RGMx5vcXLSAN5Y=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_bluetooth.png
+SHA1-Digest: K5ED9TxZOHfWLbrcsjM045JB9ws=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_check_checked.png
+SHA1-Digest: 1YFTN1rjfNZPxecN+G4c//Sj4eo=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_check_default.png
+SHA1-Digest: 17CBtv98qnMqajC7Qb+NCPAz+vc=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_cmcc.png
+SHA1-Digest: +ZTMYgF0QHO5btPsbQ2bcRC8Lpo=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_dingding.png
+SHA1-Digest: mVuuN8fCqPhzkGqXXN05UVcOPbw=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_douban.png
+SHA1-Digest: uz5S1hXuDaxt9z9fk3UVuR3IrzM=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_dropbox.png
+SHA1-Digest: 9vHD5tGZsl+1AjQghKBQ+a9Nvig=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_email.png
+SHA1-Digest: Qy0YGSA7+E5vRlIuFtmkgEONOZQ=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_evernote.png
+SHA1-Digest: +SziQkSBijwsbZq4NAozFZ/AQ1c=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_facebook.png
+SHA1-Digest: 7dsEtlij1I3qbqe7+s149fZCSy8=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_facebookmessenger.png
+SHA1-Digest: 4vPAsDWLwR0b0U7Bh/uTDUeG3EQ=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_flickr.png
+SHA1-Digest: VkRkb71LO/rbk0v9UH/0BT4copU=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_foursquare.png
+SHA1-Digest: 2tW75zR2DFT0h/yzU85SQQakg1I=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_googleplus.png
+SHA1-Digest: xQEAKX7UGugEw4cmnHHP24CjNb4=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_instagram.png
+SHA1-Digest: TOZhgsgtybtOBkuvWay632Xz/XY=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_instapaper.png
+SHA1-Digest: ZAn6Nx2nvHUa9Z+Tc/2k7MP9fyM=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_kaixin.png
+SHA1-Digest: Ms8UO43/NsW20gxozyJqJvtKs5M=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_kakaostory.png
+SHA1-Digest: 6np9PNHyuKdn8i0PchwZUJuMxPs=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_kakaotalk.png
+SHA1-Digest: MYwoGPC3IQ6FrPLIqE4xdoF6p4w=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_laiwang.png
+SHA1-Digest: jXmq7eyqUVgig3s37/72HLTdnI0=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_laiwangmoments.png
+SHA1-Digest: /7qREGncCSTrf3M4tbbnIPN6EEA=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_line.png
+SHA1-Digest: ihAsOx9b43AZqb/0UEJ3iN1T1Ng=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_linkedin.png
+SHA1-Digest: V9HN2kKRJ9acFIg2CR+wJy6Lzf4=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_meipai.png
+SHA1-Digest: y+Y1zbFp5MK0CovrpNRJ9FVCO+Y=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_mingdao.png
+SHA1-Digest: g7T5WFgI1ONmGEWcppS9//Z3rBc=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_pinterest.png
+SHA1-Digest: phBWBeD/q1X5fRN6f//IqpahhfI=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_pocket.png
+SHA1-Digest: 3n1KJsvZc7n2Kx/E4buyfV3YFmg=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_qq.png
+SHA1-Digest: kgIaJYoe11nTQbKVdgJTgDTeO3Y=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_qzone.png
+SHA1-Digest: c/Cv2RqiJVNrXIc853WMpN7dmik=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_renren.png
+SHA1-Digest: dugaDvAL1LHBzamXliq+MFmxSuA=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_shortmessage.png
+SHA1-Digest: EQHTXq88Vpevy3lp3+0OQ/2SN+E=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_sinaweibo.png
+SHA1-Digest: aGBUb20PS2Tu8tqPq57r1/ZULsw=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_telegram.png
+SHA1-Digest: xiBpL4wq4bNhnX7PCxw3I5UqGIA=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_tencentweibo.png
+SHA1-Digest: EYql+p8Qq0IwhhiVZLOij2qiVS4=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_tumblr.png
+SHA1-Digest: NOpi6troQVFo44u/6P7Bzmv+oNM=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_twitter.png
+SHA1-Digest: PO3z2iNAYxZF8soaoOcNH1IAGSY=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_vkontakte.png
+SHA1-Digest: H3HiGt6x5DkBEsSRZ+6nSuzAGN4=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_wechat.png
+SHA1-Digest: vYYbhpZMziJVwATMHfXAFQY3A0M=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_wechatfavorite.png
+SHA1-Digest: pWC168TgH27w528u7CabFjSCoVc=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_wechatmoments.png
+SHA1-Digest: dLABEEwa4+2TSQWCX6gGEfIlQ+0=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_whatsapp.png
+SHA1-Digest: Ybj48ft26kK+QOcD1THRQoUWw0g=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_yixin.png
+SHA1-Digest: UJ802z1MtMoZ617Jgls0iZ9oZ8w=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_yixinmoments.png
+SHA1-Digest: plfOoCrnzktx4bsQFAc/rmFrTKA=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_youdao.png
+SHA1-Digest: ekeTGXqO9FUca80iXdFqU2kNheY=
+
+Name: res/drawable-xhdpi-v4/ssdk_oks_classic_youtube.png
+SHA1-Digest: 86ICfLxJnXxz/wf3dS4/bqsyW3c=
+
+Name: res/drawable-xhdpi-v4/ssdk_title_div.png
+SHA1-Digest: RMma/A1YXZWXkPapQZCrWNQbRws=
+
+Name: res/drawable-xhdpi-v4/ssdk_weibo_common_shadow_top.9.png
+SHA1-Digest: RBEMOHvvxE8Nve3RlUrXaQI4vzg=
+
+Name: res/drawable-xhdpi-v4/ssdk_weibo_empty_failed.png
+SHA1-Digest: 12RsuXZNY+H+ZLlw/VR3Irg9u6U=
+
+Name: res/drawable-xhdpi-v4/tt_ad_logo_small.png
+SHA1-Digest: AFXW6JJkbe7kDMAbGsGtvaPGZec=
+
+Name: res/drawable-xhdpi-v4/tt_ad_normal_screen_loading.png
+SHA1-Digest: yFuzXNa0eecuYQj337L2WBrOM3U=
+
+Name: res/drawable-xhdpi-v4/tt_back_video.png
+SHA1-Digest: WeO89FYex8QIvApuh+wJSEHg1Xw=
+
+Name: res/drawable-xhdpi-v4/tt_close_move_details_normal.png
+SHA1-Digest: ksSUa4id8Om6DMgAQce1E0LAzRs=
+
+Name: res/drawable-xhdpi-v4/tt_close_move_details_pressed.png
+SHA1-Digest: oNbRhWRPHfPLaMKKJ8cpM46NyJ0=
+
+Name: res/drawable-xhdpi-v4/tt_dislike_icon.png
+SHA1-Digest: ZQjTU7//Nl9UBgIlcE7kBCPHqQg=
+
+Name: res/drawable-xhdpi-v4/tt_download_active.png
+SHA1-Digest: 4TdB9cjFpf0yUTXRVTKuDbHyCdA=
+
+Name: res/drawable-xhdpi-v4/tt_download_pause.png
+SHA1-Digest: z0TP9oGLyo3ATJHnXx3oLLlUg9A=
+
+Name: res/drawable-xhdpi-v4/tt_enlarge_video.png
+SHA1-Digest: u9uPP8FQCfkLPFgcQmVZCJefBg4=
+
+Name: res/drawable-xhdpi-v4/tt_forward_video.png
+SHA1-Digest: nnoeCthvUCA9/Sl1eWvXx/pHujs=
+
+Name: res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar.png
+SHA1-Digest: 0yd0u2sf6yJH1Vzslr9jnvYfeXM=
+
+Name: res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_for_dark.png
+SHA1-Digest: L/zq6wd12eBJV0O1vCJ0DWIJubo=
+
+Name: res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_press.png
+SHA1-Digest: YLZICqFLUvF4WGes59V7PpV15+0=
+
+Name: res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_press_for_dark.
+ png
+SHA1-Digest: llq5YLmEbwRADRa71s9bC/dCn+s=
+
+Name: res/drawable-xhdpi-v4/tt_loading_fullscreen.png
+SHA1-Digest: oP7uWr/CZ1fJ1YqSGJa4vH0LM+A=
+
+Name: res/drawable-xhdpi-v4/tt_new_pause_video.png
+SHA1-Digest: taOif4U0yB0Hy9y7ORk7YC47ApQ=
+
+Name: res/drawable-xhdpi-v4/tt_new_pause_video_press.png
+SHA1-Digest: taOif4U0yB0Hy9y7ORk7YC47ApQ=
+
+Name: res/drawable-xhdpi-v4/tt_new_play_video.png
+SHA1-Digest: lsMyKSoyNkOxWd1hfkLvkcFGQ08=
+
+Name: res/drawable-xhdpi-v4/tt_normalscreen_loading.png
+SHA1-Digest: yFuzXNa0eecuYQj337L2WBrOM3U=
+
+Name: res/drawable-xhdpi-v4/tt_refreshing_video_textpage_normal.png
+SHA1-Digest: mn+edpRcqD16bjzyU4r8f98Hz5o=
+
+Name: res/drawable-xhdpi-v4/tt_refreshing_video_textpage_pressed.png
+SHA1-Digest: KmYoHydnm0yHTJ8wGZfQt9vd55c=
+
+Name: res/drawable-xhdpi-v4/tt_shadow_fullscreen_top.9.png
+SHA1-Digest: PqKkTKBwW6flCmNr1dgNNIUH8oQ=
+
+Name: res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar.png
+SHA1-Digest: Lnj9OlFwffJ5b1iHECcmziAWw/0=
+
+Name: res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_press.png
+SHA1-Digest: BP5ZhtwHSEaUhxIzoqkedQ6terc=
+
+Name: res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_press_withou
+ tnight.png
+SHA1-Digest: BP5ZhtwHSEaUhxIzoqkedQ6terc=
+
+Name: res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_withoutnight
+ .png
+SHA1-Digest: Lnj9OlFwffJ5b1iHECcmziAWw/0=
+
+Name: res/drawable-xhdpi-v4/tt_shrink_fullscreen.png
+SHA1-Digest: keICyWuOfc4r3x1kRyr9pK+4xwk=
+
+Name: res/drawable-xhdpi-v4/tt_shrink_video.png
+SHA1-Digest: Qda7dyHzu/IZQk67p3hwL1IAqJU=
+
+Name: res/drawable-xhdpi-v4/tt_titlebar_close.png
+SHA1-Digest: Nk847oJwtFeqqvqbOkkGAdpol6A=
+
+Name: res/drawable-xhdpi-v4/tt_titlebar_close_for_dark.png
+SHA1-Digest: sNFBBdZc9nR8P85N1o0MVsGhgcw=
+
+Name: res/drawable-xhdpi-v4/tt_titlebar_close_press.png
+SHA1-Digest: Ndx3OaReohIj5MIUSs7nHfoskbg=
+
+Name: res/drawable-xhdpi-v4/tt_titlebar_close_press_for_dark.png
+SHA1-Digest: JnjYPu14YJSGWt4+zL2IauoT5GM=
+
+Name: res/drawable-xhdpi-v4/tt_white_lefterbackicon_titlebar.png
+SHA1-Digest: eQYnYONnk4ns4NxYOM1DVZreFxQ=
+
+Name: res/drawable-xhdpi-v4/tt_white_lefterbackicon_titlebar_press.png
+SHA1-Digest: Ycrz0y3wndadPj/XxGocZi+VSfU=
+
+Name: res/drawable-xhdpi-v4/unmute.png
+SHA1-Digest: ARrGbXfytLt/9eQWvb4UaB7Alyw=
+
+Name: res/drawable-xhdpi-v4/video_close.png
+SHA1-Digest: ZQjTU7//Nl9UBgIlcE7kBCPHqQg=
+
+Name: res/drawable-xxhdpi-v4/app_icon.png
+SHA1-Digest: rmoy5d5Yklh8xaEWI48twndI0Cs=
+
+Name: res/drawable-xxhdpi-v4/app_icon_round.png
+SHA1-Digest: rmoy5d5Yklh8xaEWI48twndI0Cs=
+
+Name: res/drawable-xxxhdpi-v4/app_icon.png
+SHA1-Digest: 3jdM0VfTHOIm3Mqdu/NHEK4ZIhs=
+
+Name: res/drawable-xxxhdpi-v4/app_icon_round.png
+SHA1-Digest: 3jdM0VfTHOIm3Mqdu/NHEK4ZIhs=
+
+Name: res/drawable/mintegral_cm_backward.xml
+SHA1-Digest: LTTDpFRKi441tg1fA7vQB1MfGto=
+
+Name: res/drawable/mintegral_cm_exits.xml
+SHA1-Digest: EctRhIJpqafj/yQAFJzmg+7SN28=
+
+Name: res/drawable/mintegral_cm_forward.xml
+SHA1-Digest: HyNvdcL5+M1j3LW0t4qOQ2iBuKg=
+
+Name: res/drawable/mintegral_cm_refresh.xml
+SHA1-Digest: Gb/vti+N79nDhY3I9SE+JpaX7rA=
+
+Name: res/drawable/mintegral_interstitial_over.xml
+SHA1-Digest: rUJU0mIuhsQcDc3Jwim1qr12H0E=
+
+Name: res/drawable/mintegral_reward_end_close_shape_oval.xml
+SHA1-Digest: CitWP3JGbk4sXaNGRlqVMEgrrZ4=
+
+Name: res/drawable/mintegral_reward_end_shape_oval.xml
+SHA1-Digest: N/P2aP25BishyG6dg9ehsZcVMWs=
+
+Name: res/drawable/mintegral_reward_shape_end_pager.xml
+SHA1-Digest: CpFQW4pR0zeaOwCMdw2or5p/OjM=
+
+Name: res/drawable/mintegral_reward_shape_progress.xml
+SHA1-Digest: yNoTVlVfaO2cFf4mRRiG1ku+w18=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: HBWADm1KjZUZzJngNU9JyQbd8go=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: rbmYr3YphatmSDzofnPoh5fpTAw=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: ESb5EkULCtPJG27ThpqC8ZNEruI=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: vSS0db74X1gzUlvPjQbBt/hHQAM=
+
+Name: res/drawable/ssdk_oks_classic_platform_cell_back.xml
+SHA1-Digest: aX+zE+CuYVLaYHHakpRNXgzySBA=
+
+Name: res/drawable/ssdk_oks_classic_progressbar.xml
+SHA1-Digest: 2bv5a9DHkgdEjq27GiGsU4G5aT0=
+
+Name: res/drawable/ssdk_weibo_common_shadow_top.9.png
+SHA1-Digest: RBEMOHvvxE8Nve3RlUrXaQI4vzg=
+
+Name: res/drawable/ssdk_weibo_retry_btn_default.xml
+SHA1-Digest: 4XH5NSIp+T/6GN1SVWgPFRsE4b4=
+
+Name: res/drawable/ssdk_weibo_retry_btn_press.xml
+SHA1-Digest: FsDyVYrsriw8jROu8AYXn4sVer8=
+
+Name: res/drawable/ssdk_weibo_retry_btn_selector.xml
+SHA1-Digest: iTKBUukDiCRqW5yBNGqTabN1qPs=
+
+Name: res/drawable/tt_ad_cover_btn_begin_bg.xml
+SHA1-Digest: A3hsXZG1ntyQIgx+rVecV+u+0FU=
+
+Name: res/drawable/tt_ad_download_progress_bar_horizontal.xml
+SHA1-Digest: iuipmQfP1mkEgcO29YxVM8Hsb0k=
+
+Name: res/drawable/tt_ad_video_loading_progressbar.xml
+SHA1-Digest: Ii79HK/oEdsgD5kOKMqeIK2efIE=
+
+Name: res/drawable/tt_circle_solid_mian.xml
+SHA1-Digest: rEvGKY1h6yCVGJG/GQzlYGxu5Pc=
+
+Name: res/drawable/tt_close_move_detail.xml
+SHA1-Digest: 7t/pAX7Ytf7supx319iKtSfAdsA=
+
+Name: res/drawable/tt_detail_video_btn_bg.xml
+SHA1-Digest: olsoZoQC473hSYYyOWZLK9qW9DA=
+
+Name: res/drawable/tt_dialog_corner_bg.xml
+SHA1-Digest: ebIUVzVfD50JdGhVcb47tx7vNqg=
+
+Name: res/drawable/tt_dislike_bottom_seletor.xml
+SHA1-Digest: uKRq9HY5ye/cGIXfWeZ4zW8GvYk=
+
+Name: res/drawable/tt_dislike_cancle_bg_selector.xml
+SHA1-Digest: 6Z4qp4Mt3UgRLm39DPMn7BpbKOI=
+
+Name: res/drawable/tt_dislike_middle_seletor.xml
+SHA1-Digest: OYwAhwwTG7QQwUztkg3rI8Ghlh0=
+
+Name: res/drawable/tt_dislike_top_bg.xml
+SHA1-Digest: OMDMsA8PV19JrSRmkaAXCP/g76Y=
+
+Name: res/drawable/tt_download_corner_bg.xml
+SHA1-Digest: Z5Kvh2tqY14e0/FaSEHnhA4UbzI=
+
+Name: res/drawable/tt_download_progress.xml
+SHA1-Digest: 1fIkAv6nncEImSFYlcXkBfDiXqk=
+
+Name: res/drawable/tt_leftbackbutton_titlebar_photo_preview.xml
+SHA1-Digest: TOrdX65Zwhd08FpTEGZtNCHbrF0=
+
+Name: res/drawable/tt_leftbackicon_selector.xml
+SHA1-Digest: OxA2GhpYiiSbnZjqZbFpkSUr/gc=
+
+Name: res/drawable/tt_leftbackicon_selector_for_dark.xml
+SHA1-Digest: Otc/LomEiQoDuxJU1d2dCOqp0vY=
+
+Name: res/drawable/tt_play_movebar_textpage.xml
+SHA1-Digest: IN9hDH4CQWR2nOFuvilyXZ0EGgU=
+
+Name: res/drawable/tt_refreshing_video_textpage.xml
+SHA1-Digest: dK1bKbGw4Wzp8HXuXVbF1nSZEZw=
+
+Name: res/drawable/tt_reward_countdown_bg.xml
+SHA1-Digest: 47CfyuJ91/SB/+4+tf5h9YeCAd8=
+
+Name: res/drawable/tt_seek_progress.xml
+SHA1-Digest: nzygIZoGYT+WhzBb3er0S7/wvb8=
+
+Name: res/drawable/tt_seek_thumb.xml
+SHA1-Digest: x58SjEQERX7oz1VQBpzJOX9Zuv4=
+
+Name: res/drawable/tt_seek_thumb_fullscreen.xml
+SHA1-Digest: OZjE2+rpNm9DWrnPmT2/RKN56gI=
+
+Name: res/drawable/tt_seek_thumb_fullscreen_press.xml
+SHA1-Digest: OZjE2+rpNm9DWrnPmT2/RKN56gI=
+
+Name: res/drawable/tt_seek_thumb_fullscreen_selector.xml
+SHA1-Digest: XowpNv3tOoINCM0KDwO+3Z4YOsk=
+
+Name: res/drawable/tt_seek_thumb_normal.xml
+SHA1-Digest: jMQ8zDar/MLLl1zCs6cCaGHyayA=
+
+Name: res/drawable/tt_seek_thumb_press.xml
+SHA1-Digest: WK6xPQsy7fnICQzbWWYw5BXVhKI=
+
+Name: res/drawable/tt_shadow_btn_back.xml
+SHA1-Digest: RzGQU6gOueDaAds248WyYt6ZNas=
+
+Name: res/drawable/tt_shadow_btn_back_withoutnight.xml
+SHA1-Digest: W300pS9EyDzWFvUzygUd2DUFEzw=
+
+Name: res/drawable/tt_skip_text_bg.xml
+SHA1-Digest: PicelJLNNBZZTMr6McW6FDAfnDQ=
+
+Name: res/drawable/tt_stop_movebar_textpage.xml
+SHA1-Digest: 2hbBMEvW5pjqyCaYEGVM/zpSIGE=
+
+Name: res/drawable/tt_titlebar_close_seletor.xml
+SHA1-Digest: jPryT+vQ/Nz4LOfec9ICR/Fi6L4=
+
+Name: res/drawable/tt_titlebar_close_seletor_for_dark.xml
+SHA1-Digest: KZm2lgx2qoyqnZkKGzj9tVcQScY=
+
+Name: res/drawable/tt_video_black_desc_gradient.xml
+SHA1-Digest: thaB3qWuIC6aaLH1xxt5gZRDjvk=
+
+Name: res/drawable/tt_video_loading_progress_bar.xml
+SHA1-Digest: 9AzEfe+eLggDyqVL1iyvvQoWGRw=
+
+Name: res/drawable/tt_video_progress.xml
+SHA1-Digest: LzTB7DFfdTaEWGgBU0qOF0mmAh8=
+
+Name: res/drawable/tt_video_traffic_continue_play_bg.xml
+SHA1-Digest: 7Tz9ITOoyfcs2G7YK4UCIolFwgQ=
+
+Name: res/drawable/tt_volume_progress.xml
+SHA1-Digest: 76UGayLRYXeEA+jDMKeW6jdrZdk=
+
+Name: res/layout-v16/notification_template_custom_big.xml
+SHA1-Digest: IyZ/XB/uTxgfr1uh3uqtC+90RT0=
+
+Name: res/layout-v17/notification_action.xml
+SHA1-Digest: yBL7P0B1xfjicp+qfXyT1GyTOUc=
+
+Name: res/layout-v17/notification_action_tombstone.xml
+SHA1-Digest: 0ObdnUqTChzTfz6Ym86CirhrcBU=
+
+Name: res/layout-v17/notification_template_big_media.xml
+SHA1-Digest: zfmUoJULRR/U3zPaOlsV9kp5p48=
+
+Name: res/layout-v17/notification_template_big_media_custom.xml
+SHA1-Digest: I+ow3pxfS4qtr+05Oyrp7HgNH10=
+
+Name: res/layout-v17/notification_template_big_media_narrow.xml
+SHA1-Digest: TLzp4C+mTuTutUPTk1naATEtszw=
+
+Name: res/layout-v17/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: FmzzZ2aQkBFz4+9VfDoOUYqmHuY=
+
+Name: res/layout-v17/notification_template_custom_big.xml
+SHA1-Digest: eohXQkQIjJkybl21WRIfliaNGP0=
+
+Name: res/layout-v17/notification_template_lines_media.xml
+SHA1-Digest: dX4HuHw8qKg/Y/U0LKzQV9ME9aY=
+
+Name: res/layout-v17/notification_template_media.xml
+SHA1-Digest: qjjWbKyconMmMLyfbzsZEo+YnBg=
+
+Name: res/layout-v17/notification_template_media_custom.xml
+SHA1-Digest: uLQGwZUtovXxXtK8adcMvtJHgDA=
+
+Name: res/layout-v17/tt_activity_rewardvideo.xml
+SHA1-Digest: 5bw4H6ioVM82eWtuX7ofU14SGBc=
+
+Name: res/layout-v17/tt_activity_videolandingpage.xml
+SHA1-Digest: ezFysgbIGaA/4fdBwQK/JNQJrl8=
+
+Name: res/layout-v17/tt_ttopenad_download_notification_layout.xml
+SHA1-Digest: jOs5wnMCuBekINzza5QiS/B26dY=
+
+Name: res/layout-v21/notification_action.xml
+SHA1-Digest: 4C0glC6OEQWSpxY2NIRGUDUoPq0=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA1-Digest: x9CKEGt92cUKI5fi8crjaYoMdU0=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA1-Digest: eKXRE5QcCbeN92HlU3JiFTXOgkw=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA1-Digest: 36mg+yhSJf3QTCxO02CpYznHuwk=
+
+Name: res/layout-v21/tt_activity_rewardvideo.xml
+SHA1-Digest: IhXQu5+JgmCCw2EWhsYfu6thuyA=
+
+Name: res/layout-v21/tt_video_play_layout_for_live.xml
+SHA1-Digest: MzA3lK2sAiSp5zjqiE4lDIM5N04=
+
+Name: res/layout/loading_alert.xml
+SHA1-Digest: fDq37L61npHMiEpbufaVMWj4FkI=
+
+Name: res/layout/mintegral_interstitial_activity.xml
+SHA1-Digest: 1BSLQo4thhFOjjnCM1lVsSgreD4=
+
+Name: res/layout/mintegral_jscommon_authoritylayout.xml
+SHA1-Digest: DlH10wo5GqwIRpSuBHyhalrmZy8=
+
+Name: res/layout/mintegral_playercommon_player_view.xml
+SHA1-Digest: ycU3Tk3fDuVFJuxcxq5SXl8+FQE=
+
+Name: res/layout/mintegral_reward_activity_video_templete.xml
+SHA1-Digest: FMMPIw1OnDkCTxDyP7/GoBpNCwM=
+
+Name: res/layout/mintegral_reward_clickable_cta.xml
+SHA1-Digest: 3zR8SbhYpgqsJD0Vi/yPkZwhb+I=
+
+Name: res/layout/mintegral_reward_endcard_h5.xml
+SHA1-Digest: AYlNbvD++tmbCgznX23SGAmlaps=
+
+Name: res/layout/mintegral_reward_endcard_native_hor.xml
+SHA1-Digest: z7Uw/P+K9540uf//2tfakZDJtvY=
+
+Name: res/layout/mintegral_reward_endcard_native_land.xml
+SHA1-Digest: ZYJE2CgLqyGdfOtD3SD5pnSuK0U=
+
+Name: res/layout/mintegral_reward_endcard_vast.xml
+SHA1-Digest: YKBNjYtHjpM7u/2suq1V/sp/xzA=
+
+Name: res/layout/mintegral_reward_videoview_item.xml
+SHA1-Digest: o10k5d0kFg30F9lGWLhf4PTRHtw=
+
+Name: res/layout/notification_action.xml
+SHA1-Digest: cBlsVKsFmqHw7W6Kl/j8RtB3+FQ=
+
+Name: res/layout/notification_action_tombstone.xml
+SHA1-Digest: 95m3rR/JEjC3Xt9ZgtHetq+YmaA=
+
+Name: res/layout/notification_media_action.xml
+SHA1-Digest: hJSS4pd3o8lllMliLlquzfGLXN4=
+
+Name: res/layout/notification_media_cancel_action.xml
+SHA1-Digest: U55IE3UbxqO5DR/pVvDtDPKsEA0=
+
+Name: res/layout/notification_template_big_media.xml
+SHA1-Digest: S0nVbVeDbPBTld+6ZUueMAEF6TU=
+
+Name: res/layout/notification_template_big_media_custom.xml
+SHA1-Digest: Zn0OYx7v+cDVssnSPT58Wd/fKkw=
+
+Name: res/layout/notification_template_big_media_narrow.xml
+SHA1-Digest: z7FSgPnNGevytLQnCPgOcgla/RM=
+
+Name: res/layout/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: ZyM1YLW3pKeXJFibqq/DCvQLPoU=
+
+Name: res/layout/notification_template_custom_big.xml
+SHA1-Digest: YjYRilg2ty0OgEpAAKchrcdlvK4=
+
+Name: res/layout/notification_template_icon_group.xml
+SHA1-Digest: syo9012wTNa5MwzyRllY8As/tZU=
+
+Name: res/layout/notification_template_lines_media.xml
+SHA1-Digest: nRXDzkt3S3CayWjG8jKsoqwDtP0=
+
+Name: res/layout/notification_template_media.xml
+SHA1-Digest: LfoJ5s/Lfsn/A0Nk5Zvel0/CT14=
+
+Name: res/layout/notification_template_media_custom.xml
+SHA1-Digest: TWEvyqu+gIVXH92USSRUrbLhQUI=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: sQ2a5nelwnSf9xDbMdnZuAj0yek=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: 7fLhBnx9KkFSBr4bXsny8M3F2UQ=
+
+Name: res/layout/tt_activity_rewardvideo.xml
+SHA1-Digest: fw4d2UQ2AE3e4XX8qmieHxwZ1YE=
+
+Name: res/layout/tt_activity_ttlandingpage.xml
+SHA1-Digest: /NOAqPzGNo4RH9uY94f6Q6Sp7tc=
+
+Name: res/layout/tt_activity_videolandingpage.xml
+SHA1-Digest: wuvg3QefPmIYMNQUlJ1wBYkDr2E=
+
+Name: res/layout/tt_ad_layout_video.xml
+SHA1-Digest: 9i6O5xjkbZ6lsDabPUgIa9S1C1g=
+
+Name: res/layout/tt_browser_titlebar.xml
+SHA1-Digest: lVqGm6x5Cp+y20xMZyz+C1o7sL4=
+
+Name: res/layout/tt_browser_titlebar_for_dark.xml
+SHA1-Digest: Z4i4zBrp+tJTmNjP29davns8p+o=
+
+Name: res/layout/tt_dialog_listview_item.xml
+SHA1-Digest: mzlf1bJYBbyasgx5thYIHcBCBFY=
+
+Name: res/layout/tt_dislike_dialog_layout.xml
+SHA1-Digest: UO764PckNOb4mB8Ys0liIDjSWgY=
+
+Name: res/layout/tt_insert_ad_layout.xml
+SHA1-Digest: 103JolbOi1mD6YNakZZR1wXyreQ=
+
+Name: res/layout/tt_native_video_ad_view.xml
+SHA1-Digest: 4auqhW83P1P4GzKOx15PydQYp+o=
+
+Name: res/layout/tt_splash_view.xml
+SHA1-Digest: ml6NQBrI9Hk2u5H1m+AbBi7E7yw=
+
+Name: res/layout/tt_ttopenad_download_notification_layout.xml
+SHA1-Digest: YUdRAozqt/TKySlsnMd6nekyVWs=
+
+Name: res/layout/tt_video_play_layout_for_live.xml
+SHA1-Digest: vpED4o0TnFfzAp3XCvs0qD41Rw0=
+
+Name: res/layout/tt_video_progress_dialog.xml
+SHA1-Digest: x063s/0wpPprnQ5C/0yXE/L7yCc=
+
+Name: res/layout/tt_video_traffic_tip.xml
+SHA1-Digest: nMcnL7H630DJ4W9bCLrJ05+fSC0=
+
+Name: res/xml/gdt_file_path.xml
+SHA1-Digest: Rs18H+bkzilnNgM3BUNAGeZFCz8=
+
+Name: resources.arsc
+SHA1-Digest: NZSS2sNZmySO/sHugkI6sFh+SIs=
+

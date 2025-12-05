@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <pl.droidsonroids.gif.GifImageView
+        android:id="@+id/splash_ad_gif"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="#ffffff"
+        android:gravity="center"
+        android:layout_gravity="top|right"
+        android:id="@+id/splash_skip_tv"
+        android:background="@drawable/tt_skip_text_bg"
+        android:layout_width="70dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="10dp"
+        android:text="3s | 跳过"/>
+    <ImageView
+        android:layout_gravity="bottom|right"
+        android:id="@+id/splash_ad_logo"
+        android:background="@drawable/tt_ad_logo_small"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="15dp"/>
+</FrameLayout>
